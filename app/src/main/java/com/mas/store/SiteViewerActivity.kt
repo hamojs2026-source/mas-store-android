@@ -1,1 +1,84 @@
-cGFja2FnZSBjb20ubWFzLnN0b3JlCgppbXBvcnQgYW5kcm9pZC5hbm5vdGF0aW9uLlN1cHByZXNzTGludAppbXBvcnQgYW5kcm9pZC5hcHAuQWN0aXZpdHkKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50CmltcG9ydCBhbmRyb2lkLm5ldC5VcmkKaW1wb3J0IGFuZHJvaWQub3MuQnVuZGxlCmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldwppbXBvcnQgYW5kcm9pZC53ZWJraXQuV2ViQ2hyb21lQ2xpZW50CmltcG9ydCBhbmRyb2lkLndlYmtpdC5XZWJSZXNvdXJjZVJlcXVlc3QKaW1wb3J0IGFuZHJvaWQud2Via2l0LldlYlZpZXcKaW1wb3J0IGFuZHJvaWQud2Via2l0LldlYlZpZXdDbGllbnQKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LkJ1dHRvbgppbXBvcnQgYW5kcm9pZC53aWRnZXQuUHJvZ3Jlc3NCYXIKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LlRleHRWaWV3CgovKiogRnVsbC1zY3JlZW4gaW4tYXBwIHZpZXdlciBmb3IgcHJvZHVjdCB3ZWJzaXRlcyDigJQgdGl0bGUgYmFyLCBubyBhZGRyZXNzIGJhci4gKi8KY2xhc3MgU2l0ZVZpZXdlckFjdGl2aXR5IDogQWN0aXZpdHkoKSB7CgogICAgcHJpdmF0ZSBsYXRlaW5pdCB2YXIgd2ViVmlldzogV2ViVmlldwoKICAgIEBTdXBwcmVzc0xpbnQoIlNldEphdmFTY3JpcHRFbmFibGVkIikKICAgIG92ZXJyaWRlIGZ1biBvbkNyZWF0ZShzYXZlZEluc3RhbmNlU3RhdGU6IEJ1bmRsZT8pIHsKICAgICAgICBzdXBlci5vbkNyZWF0ZShzYXZlZEluc3RhbmNlU3RhdGUpCiAgICAgICAgc2V0Q29udGVudFZpZXcoUi5sYXlvdXQuYWN0aXZpdHlfc2l0ZV92aWV3ZXIpCgogICAgICAgIHZhbCB1cmwgPSBpbnRlbnQuZ2V0U3RyaW5nRXh0cmEoRVhUUkFfVVJMKSA/OiAiIgogICAgICAgIGZpbmRWaWV3QnlJZDxUZXh0Vmlldz4oUi5pZC50dlRpdGxlKS50ZXh0ID0gaW50ZW50LmdldFN0cmluZ0V4dHJhKEVYVFJBX1RJVExFKSA/OiAiIgogICAgICAgIGZpbmRWaWV3QnlJZDxCdXR0b24+KFIuaWQuYnRuQ2xvc2UpLnNldE9uQ2xpY2tMaXN0ZW5lciB7IGZpbmlzaCgpIH0KCiAgICAgICAgdmFsIHByb2dyZXNzID0gZmluZFZpZXdCeUlkPFByb2dyZXNzQmFyPihSLmlkLnNpdGVQcm9ncmVzcykKICAgICAgICB3ZWJWaWV3ID0gZmluZFZpZXdCeUlkKFIuaWQuc2l0ZVdlYlZpZXcpCiAgICAgICAgd2ViVmlldy5zZXR0aW5ncy5hcHBseSB7CiAgICAgICAgICAgIGphdmFTY3JpcHRFbmFibGVkID0gdHJ1ZQogICAgICAgICAgICBkb21TdG9yYWdlRW5hYmxlZCA9IHRydWUKICAgICAgICAgICAgbG9hZFdpdGhPdmVydmlld01vZGUgPSB0cnVlCiAgICAgICAgICAgIHVzZVdpZGVWaWV3UG9ydCA9IHRydWUKICAgICAgICB9CiAgICAgICAgd2ViVmlldy53ZWJDaHJvbWVDbGllbnQgPSBvYmplY3QgOiBXZWJDaHJvbWVDbGllbnQoKSB7CiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvblByb2dyZXNzQ2hhbmdlZCh2aWV3OiBXZWJWaWV3PywgbmV3UHJvZ3Jlc3M6IEludCkgewogICAgICAgICAgICAgICAgcHJvZ3Jlc3MucHJvZ3Jlc3MgPSBuZXdQcm9ncmVzcwogICAgICAgICAgICAgICAgcHJvZ3Jlc3MudmlzaWJpbGl0eSA9IGlmIChuZXdQcm9ncmVzcyA+PSAxMDApIFZpZXcuR09ORSBlbHNlIFZpZXcuVklTSUJMRQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHdlYlZpZXcud2ViVmlld0NsaWVudCA9IG9iamVjdCA6IFdlYlZpZXdDbGllbnQoKSB7CiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBzaG91bGRPdmVycmlkZVVybExvYWRpbmcodmlldzogV2ViVmlldz8sIHJlcXVlc3Q6IFdlYlJlc291cmNlUmVxdWVzdD8pOiBCb29sZWFuIHsKICAgICAgICAgICAgICAgIHZhbCB1cmkgPSByZXF1ZXN0Py51cmwgPzogcmV0dXJuIGZhbHNlCiAgICAgICAgICAgICAgICB2YWwgc2NoZW1lID0gdXJpLnNjaGVtZT8ubG93ZXJjYXNlKCkgPzogcmV0dXJuIGZhbHNlCiAgICAgICAgICAgICAgICBpZiAoc2NoZW1lID09ICJodHRwIiB8fCBzY2hlbWUgPT0gImh0dHBzIikgcmV0dXJuIGZhbHNlCiAgICAgICAgICAgICAgICByZXR1cm4gdHJ5IHsKICAgICAgICAgICAgICAgICAgICBzdGFydEFjdGl2aXR5KEludGVudChJbnRlbnQuQUNUSU9OX1ZJRVcsIHVyaSkuYWRkRmxhZ3MoSW50ZW50LkZMQUdfQUNUSVZJVFlfTkVXX1RBU0spKQogICAgICAgICAgICAgICAgICAgIHRydWUKICAgICAgICAgICAgICAgIH0gY2F0Y2ggKF86IEV4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgICAgIHRydWUKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBpZiAodXJsLmlzTm90QmxhbmsoKSkgd2ViVmlldy5sb2FkVXJsKHVybCkKICAgIH0KCiAgICBARGVwcmVjYXRlZCgiRGVwcmVjYXRlZCBpbiBKYXZhIikKICAgIG92ZXJyaWRlIGZ1biBvbkJhY2tQcmVzc2VkKCkgewogICAgICAgIGlmICh0aGlzOjp3ZWJWaWV3LmlzSW5pdGlhbGl6ZWQgJiYgd2ViVmlldy5jYW5Hb0JhY2soKSkgd2ViVmlldy5nb0JhY2soKSBlbHNlIHN1cGVyLm9uQmFja1ByZXNzZWQoKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkRlc3Ryb3koKSB7CiAgICAgICAgaWYgKHRoaXM6OndlYlZpZXcuaXNJbml0aWFsaXplZCkgd2ViVmlldy5kZXN0cm95KCkKICAgICAgICBzdXBlci5vbkRlc3Ryb3koKQogICAgfQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEVYVFJBX1VSTCA9ICJ1cmwiCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgRVhUUkFfVElUTEUgPSAidGl0bGUiCgogICAgICAgIGZ1biBzdGFydChjb250ZXh0OiBDb250ZXh0LCB1cmw6IFN0cmluZywgdGl0bGU6IFN0cmluZykgewogICAgICAgICAgICB2YWwgaW50ZW50ID0gSW50ZW50KGNvbnRleHQsIFNpdGVWaWV3ZXJBY3Rpdml0eTo6Y2xhc3MuamF2YSkuYXBwbHkgewogICAgICAgICAgICAgICAgcHV0RXh0cmEoRVhUUkFfVVJMLCB1cmwpCiAgICAgICAgICAgICAgICBwdXRFeHRyYShFWFRSQV9USVRMRSwgdGl0bGUpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgY29udGV4dC5zdGFydEFjdGl2aXR5KGludGVudCkKICAgICAgICB9CiAgICB9Cn0K
+package com.mas.store
+
+import android.annotation.SuppressLint
+import android.app.Activity
+import android.content.Context
+import android.content.Intent
+import android.net.Uri
+import android.os.Bundle
+import android.view.View
+import android.webkit.WebChromeClient
+import android.webkit.WebResourceRequest
+import android.webkit.WebView
+import android.webkit.WebViewClient
+import android.widget.Button
+import android.widget.ProgressBar
+import android.widget.TextView
+
+/** Full-screen in-app viewer for product websites — title bar, no address bar. */
+class SiteViewerActivity : Activity() {
+
+    private lateinit var webView: WebView
+
+    @SuppressLint("SetJavaScriptEnabled")
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContentView(R.layout.activity_site_viewer)
+
+        val url = intent.getStringExtra(EXTRA_URL) ?: ""
+        findViewById<TextView>(R.id.tvTitle).text = intent.getStringExtra(EXTRA_TITLE) ?: ""
+        findViewById<Button>(R.id.btnClose).setOnClickListener { finish() }
+
+        val progress = findViewById<ProgressBar>(R.id.siteProgress)
+        webView = findViewById(R.id.siteWebView)
+        webView.settings.apply {
+            javaScriptEnabled = true
+            domStorageEnabled = true
+            loadWithOverviewMode = true
+            useWideViewPort = true
+        }
+        webView.webChromeClient = object : WebChromeClient() {
+            override fun onProgressChanged(view: WebView?, newProgress: Int) {
+                progress.progress = newProgress
+                progress.visibility = if (newProgress >= 100) View.GONE else View.VISIBLE
+            }
+        }
+        webView.webViewClient = object : WebViewClient() {
+            override fun shouldOverrideUrlLoading(view: WebView?, request: WebResourceRequest?): Boolean {
+                val uri = request?.url ?: return false
+                val scheme = uri.scheme?.lowercase() ?: return false
+                if (scheme == "http" || scheme == "https") return false
+                return try {
+                    startActivity(Intent(Intent.ACTION_VIEW, uri).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+                    true
+                } catch (_: Exception) {
+                    true
+                }
+            }
+        }
+        if (url.isNotBlank()) webView.loadUrl(url)
+    }
+
+    @Deprecated("Deprecated in Java")
+    override fun onBackPressed() {
+        if (this::webView.isInitialized && webView.canGoBack()) webView.goBack() else super.onBackPressed()
+    }
+
+    override fun onDestroy() {
+        if (this::webView.isInitialized) webView.destroy()
+        super.onDestroy()
+    }
+
+    companion object {
+        private const val EXTRA_URL = "url"
+        private const val EXTRA_TITLE = "title"
+
+        fun start(context: Context, url: String, title: String) {
+            val intent = Intent(context, SiteViewerActivity::class.java).apply {
+                putExtra(EXTRA_URL, url)
+                putExtra(EXTRA_TITLE, title)
+            }
+            context.startActivity(intent)
+        }
+    }
+}
