@@ -1,1 +1,5 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBBZGFwdGl2ZSBpY29uIGJhY2tncm91bmQ6IHNvbGlkIE1BUyBTVE9SRSBibHVlIC0tPgo8c2hhcGUgeG1sbnM6YW5kcm9pZD0iaHR0cDovL3NjaGVtYXMuYW5kcm9pZC5jb20vYXBrL3Jlcy9hbmRyb2lkIiBhbmRyb2lkOnNoYXBlPSJyZWN0YW5nbGUiPgogICAgPHNvbGlkIGFuZHJvaWQ6Y29sb3I9IiMwMDcxRTMiIC8+Cjwvc2hhcGU+Cg==
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Adaptive icon background: solid MAS STORE blue -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="#0071E3" />
+</shape>
