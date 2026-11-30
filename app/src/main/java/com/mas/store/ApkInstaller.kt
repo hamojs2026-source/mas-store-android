@@ -1,1 +1,285 @@
-cGFja2FnZSBjb20ubWFzLnN0b3JlCgppbXBvcnQgYW5kcm9pZC5hcHAuQWN0aXZpdHkKaW1wb3J0IGFuZHJvaWQuYXBwLk5vdGlmaWNhdGlvbkNoYW5uZWwKaW1wb3J0IGFuZHJvaWQuYXBwLk5vdGlmaWNhdGlvbk1hbmFnZXIKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50CmltcG9ydCBhbmRyb2lkLm5ldC5VcmkKaW1wb3J0IGFuZHJvaWQub3MuQnVpbGQKaW1wb3J0IGFuZHJvaWQucHJvdmlkZXIuU2V0dGluZ3MKaW1wb3J0IGFuZHJvaWR4LmNvcmUuY29udGVudC5GaWxlUHJvdmlkZXIKaW1wb3J0IG9yZy5qc29uLkpTT05PYmplY3QKaW1wb3J0IGphdmEuaW8uRmlsZQppbXBvcnQgamF2YS5pby5GaWxlT3V0cHV0U3RyZWFtCmltcG9ydCBqYXZhLm5ldC5IdHRwVVJMQ29ubmVjdGlvbgppbXBvcnQgamF2YS5uZXQuVVJMCmltcG9ydCBqYXZhLnNlY3VyaXR5Lk1lc3NhZ2VEaWdlc3QKaW1wb3J0IGphdmEudXRpbC5jb25jdXJyZW50LkNvbmN1cnJlbnRIYXNoTWFwCmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5FeGVjdXRvcnMKCi8qKgogKiBEb3dubG9hZHMgQVBLIGZpbGVzIGZvciB0aGUgd2ViIHN0b3JlIGFuZCBoYW5kcyB0aGVtIHRvIHRoZSBzeXN0ZW0gaW5zdGFsbGVyLgogKgogKiBUaGlzIGltcGxlbWVudHMgdGhlIG5hdGl2ZSBoYWxmIG9mIHRoZSBjb250cmFjdCB0aGF0IHRoZSBzdG9yZSdzIGFwcC5qcwogKiBhbHJlYWR5IHVzZXMgdGhyb3VnaCBgd2luZG93Lk1BU0FuZHJvaWRgOgogKiAgLSBpbnN0YWxsKHVybCwgaWQsIHRpdGxlLCBzaGEyNTYpIHN0YXJ0cyBhIGJhY2tncm91bmQgZG93bmxvYWQgaGVyZS4KICogIC0gUHJvZ3Jlc3MgYW5kIHJlc3VsdHMgYXJlIHB1c2hlZCBiYWNrIHRvIHRoZSBwYWdlIGJ5IGNhbGxpbmcKICogICAgYHdpbmRvdy5vbk5hdGl2ZUV2ZW50KGpzb25TdHJpbmcpYCB3aXRoIGV2ZW50czoKICogICAgcHJvZ3Jlc3Mge3BjfSDCtyBpbnN0YWxsaW5nIHtwa2d9IMK3IGNvbmZpcm0gwrcgZG9uZSDCtyBjYW5jZWxsZWQgwrcKICogICAgcGVybWlzc2lvbiDCtyBlcnJvciB7bXNnfQogKiAgLSBnZXRBY3RpdmUoKSByZXBvcnRzIGRvd25sb2FkcyBzdGlsbCBydW5uaW5nLCBjYW5jZWwoaWQpIGFib3J0cyBvbmUuCiAqLwpvYmplY3QgQXBrSW5zdGFsbGVyIHsKCiAgICBwcml2YXRlIGRhdGEgY2xhc3MgQWN0aXZlKHZhciBwYzogSW50LCB2YXIgc3RhdGU6IFN0cmluZykKICAgIHByaXZhdGUgZGF0YSBjbGFzcyBQZW5kaW5nKHZhbCBpZDogU3RyaW5nLCB2YWwgcGtnOiBTdHJpbmcsIHZhciBsYXVuY2hlZEF0OiBMb25nLCB2YXIgc2F3UGF1c2U6IEJvb2xlYW4pCgogICAgcHJpdmF0ZSB2YWwgYWN0aXZlID0gQ29uY3VycmVudEhhc2hNYXA8U3RyaW5nLCBBY3RpdmU+KCkKICAgIHByaXZhdGUgdmFsIGNhbmNlbGxlZElkcyA9IENvbmN1cnJlbnRIYXNoTWFwLm5ld0tleVNldDxTdHJpbmc+KCkKICAgIHByaXZhdGUgdmFsIGNvbm5lY3Rpb25zID0gQ29uY3VycmVudEhhc2hNYXA8U3RyaW5nLCBIdHRwVVJMQ29ubmVjdGlvbj4oKQogICAgcHJpdmF0ZSB2YWwgZXhlY3V0b3IgPSBFeGVjdXRvcnMubmV3Q2FjaGVkVGhyZWFkUG9vbCgpCgogICAgQFZvbGF0aWxlIHByaXZhdGUgdmFyIHBlbmRpbmc6IFBlbmRpbmc/ID0gbnVsbAoKICAgIGxhdGVpbml0IHZhciBhcHBDb250ZXh0OiBDb250ZXh0CiAgICAgICAgcHJpdmF0ZSBzZXQKCiAgICAvKiogU2V0IGJ5IE1haW5BY3Rpdml0eTogcmVjZWl2ZXMgZWFjaCBldmVudCBhcyBhIEpTT04gc3RyaW5nLiAqLwogICAgdmFyIGV2ZW50U2luazogKChTdHJpbmcpIC0+IFVuaXQpPyA9IG51bGwKCiAgICBmdW4gaW5pdChjb250ZXh0OiBDb250ZXh0KSB7CiAgICAgICAgYXBwQ29udGV4dCA9IGNvbnRleHQuYXBwbGljYXRpb25Db250ZXh0CiAgICAgICAgTm90aWZpZXIuY3JlYXRlQ2hhbm5lbChhcHBDb250ZXh0KQogICAgfQoKICAgIHByaXZhdGUgZnVuIGVtaXQoaWQ6IFN0cmluZywgdHlwZTogU3RyaW5nLCBleHRyYTogKEpTT05PYmplY3QpIC0+IFVuaXQgPSB7fSkgewogICAgICAgIHZhbCBqc29uID0gSlNPTk9iamVjdCgpCiAgICAgICAganNvbi5wdXQoImlkIiwgaWQpCiAgICAgICAganNvbi5wdXQoInR5cGUiLCB0eXBlKQogICAgICAgIGV4dHJhKGpzb24pCiAgICAgICAgZXZlbnRTaW5rPy5pbnZva2UoanNvbi50b1N0cmluZygpKQogICAgfQoKICAgIGZ1biBhY3RpdmVKc29uKCk6IFN0cmluZyB7CiAgICAgICAgdmFsIHJvb3QgPSBKU09OT2JqZWN0KCkKICAgICAgICBmb3IgKChpZCwgYSkgaW4gYWN0aXZlKSB7CiAgICAgICAgICAgIHZhbCBpdGVtID0gSlNPTk9iamVjdCgpCiAgICAgICAgICAgIGl0ZW0ucHV0KCJwYyIsIGEucGMpCiAgICAgICAgICAgIGl0ZW0ucHV0KCJzdGF0ZSIsIGEuc3RhdGUpCiAgICAgICAgICAgIHJvb3QucHV0KGlkLCBpdGVtKQogICAgICAgIH0KICAgICAgICByZXR1cm4gcm9vdC50b1N0cmluZygpCiAgICB9CgogICAgZnVuIGluc3RhbGwoYWN0aXZpdHk6IEFjdGl2aXR5LCB1cmw6IFN0cmluZywgaWQ6IFN0cmluZywgdGl0bGU6IFN0cmluZywgc2hhMjU2OiBTdHJpbmcpIHsKICAgICAgICBpZiAoYWN0aXZlLmNvbnRhaW5zS2V5KGlkKSkgcmV0dXJuCiAgICAgICAgLy8gQW5kcm9pZCA4KyByZXF1aXJlcyB0aGUgImluc3RhbGwgZnJvbSB0aGlzIHNvdXJjZSIgZ3JhbnQgZmlyc3QuCiAgICAgICAgaWYgKEJ1aWxkLlZFUlNJT04uU0RLX0lOVCA+PSBCdWlsZC5WRVJTSU9OX0NPREVTLk8gJiYKICAgICAgICAgICAgIWFjdGl2aXR5LnBhY2thZ2VNYW5hZ2VyLmNhblJlcXVlc3RQYWNrYWdlSW5zdGFsbHMoKQogICAgICAgICkgewogICAgICAgICAgICBlbWl0KGlkLCAicGVybWlzc2lvbiIpCiAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICB2YWwgc2V0dGluZ3MgPSBJbnRlbnQoCiAgICAgICAgICAgICAgICAgICAgU2V0dGluZ3MuQUNUSU9OX01BTkFHRV9VTktOT1dOX0FQUF9TT1VSQ0VTLAogICAgICAgICAgICAgICAgICAgIFVyaS5wYXJzZSgicGFja2FnZToiICsgYWN0aXZpdHkucGFja2FnZU5hbWUpCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICBhY3Rpdml0eS5zdGFydEFjdGl2aXR5KHNldHRpbmdzKQogICAgICAgICAgICB9IGNhdGNoIChfOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgY2FuY2VsbGVkSWRzLnJlbW92ZShpZCkKICAgICAgICBhY3RpdmVbaWRdID0gQWN0aXZlKDAsICJkb3dubG9hZCIpCiAgICAgICAgZXhlY3V0b3IuZXhlY3V0ZSB7IGRvd25sb2FkKGFjdGl2aXR5LCB1cmwsIGlkLCB0aXRsZSwgc2hhMjU2KSB9CiAgICB9CgogICAgZnVuIGNhbmNlbChpZDogU3RyaW5nKSB7CiAgICAgICAgY2FuY2VsbGVkSWRzLmFkZChpZCkKICAgICAgICBjb25uZWN0aW9uc1tpZF0/LmRpc2Nvbm5lY3QoKQogICAgICAgIGlmICghYWN0aXZlLmNvbnRhaW5zS2V5KGlkKSkgewogICAgICAgICAgICAvLyBOb3RoaW5nIGRvd25sb2FkaW5nIChlLmcuIHRoZSBpbnN0YWxsZXIgcHJvbXB0IGlzIG9wZW4pOiBjbG9zZSB0aGUgZmxvdy4KICAgICAgICAgICAgaWYgKHBlbmRpbmc/LmlkID09IGlkKSBwZW5kaW5nID0gbnVsbAogICAgICAgICAgICBlbWl0KGlkLCAiY2FuY2VsbGVkIikKICAgICAgICB9CiAgICAgICAgLy8gSWYgYSBkb3dubG9hZCBpcyBydW5uaW5nLCBpdHMgbG9vcCBzZWVzIHRoZSBmbGFnIGFuZCBlbWl0cyAiY2FuY2VsbGVkIi4KICAgIH0KCiAgICAvKiogQ2FsbGVkIGZyb20gTWFpbkFjdGl2aXR5Lm9uUGF1c2Ugc28gYW4gaW5zdGFsbGVyIHJlc3VsdCBpcyBub3QgcmVhZCB0b28gZWFybHkuICovCiAgICBmdW4gbm90ZUhvc3RQYXVzZWQoKSB7CiAgICAgICAgcGVuZGluZz8uc2F3UGF1c2UgPSB0cnVlCiAgICB9CgogICAgLyoqIENhbGxlZCBmcm9tIE1haW5BY3Rpdml0eS5vblJlc3VtZTogZGlkIHRoZSBwZW5kaW5nIGluc3RhbGwgYWN0dWFsbHkgaGFwcGVuPyAqLwogICAgZnVuIG9uSG9zdFJlc3VtZSgpIHsKICAgICAgICB2YWwgcCA9IHBlbmRpbmcgPzogcmV0dXJuCiAgICAgICAgaWYgKCFwLnNhd1BhdXNlKSByZXR1cm4KICAgICAgICBwZW5kaW5nID0gbnVsbAogICAgICAgIGlmIChpc1BhY2thZ2VJbnN0YWxsZWQocC5wa2cpKSB7CiAgICAgICAgICAgIGVtaXQocC5pZCwgImRvbmUiKQogICAgICAgICAgICBlbWl0KCIiLCAicGtnY2hhbmdlZCIpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgZW1pdChwLmlkLCAiY2FuY2VsbGVkIikKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaXNQYWNrYWdlSW5zdGFsbGVkKHBrZzogU3RyaW5nKTogQm9vbGVhbiB7CiAgICAgICAgaWYgKHBrZy5pc0JsYW5rKCkpIHJldHVybiBmYWxzZQogICAgICAgIHJldHVybiB0cnkgewogICAgICAgICAgICBAU3VwcHJlc3MoIkRFUFJFQ0FUSU9OIikKICAgICAgICAgICAgYXBwQ29udGV4dC5wYWNrYWdlTWFuYWdlci5nZXRQYWNrYWdlSW5mbyhwa2csIDApCiAgICAgICAgICAgIHRydWUKICAgICAgICB9IGNhdGNoIChfOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgZmFsc2UKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZG93bmxvYWQoYWN0aXZpdHk6IEFjdGl2aXR5LCB1cmw6IFN0cmluZywgaWQ6IFN0cmluZywgdGl0bGU6IFN0cmluZywgc2hhMjU2OiBTdHJpbmcpIHsKICAgICAgICB2YWwgc2FmZUlkID0gaWQucmVwbGFjZShSZWdleCgiW15BLVphLXowLTlfLV0iKSwgIl8iKQogICAgICAgIHZhbCBkaXIgPSBGaWxlKGFwcENvbnRleHQuY2FjaGVEaXIsICJhcGtzIikuYXBwbHkgeyBta2RpcnMoKSB9CiAgICAgICAgdmFsIGZpbGUgPSBGaWxlKGRpciwgIiRzYWZlSWQuYXBrIikKICAgICAgICB0cnkgewogICAgICAgICAgICB2YWwgY29ubiA9IFVSTCh1cmwpLm9wZW5Db25uZWN0aW9uKCkgYXMgSHR0cFVSTENvbm5lY3Rpb24KICAgICAgICAgICAgY29ubi5pbnN0YW5jZUZvbGxvd1JlZGlyZWN0cyA9IHRydWUKICAgICAgICAgICAgY29ubi5jb25uZWN0VGltZW91dCA9IDIwMDAwCiAgICAgICAgICAgIGNvbm4ucmVhZFRpbWVvdXQgPSAzMDAwMAogICAgICAgICAgICBjb25uZWN0aW9uc1tpZF0gPSBjb25uCiAgICAgICAgICAgIGNvbm4uY29ubmVjdCgpCiAgICAgICAgICAgIGlmIChjb25uLnJlc3BvbnNlQ29kZSAhaW4gMjAwLi4yOTkpIHRocm93IEV4Y2VwdGlvbigiSFRUUCAiICsgY29ubi5yZXNwb25zZUNvZGUpCiAgICAgICAgICAgIHZhbCB0b3RhbCA9IGNvbm4uY29udGVudExlbmd0aExvbmcKICAgICAgICAgICAgdmFyIGRvbmUgPSAwTAogICAgICAgICAgICB2YXIgbGFzdFBjID0gLTEKICAgICAgICAgICAgY29ubi5pbnB1dFN0cmVhbS51c2UgeyBpbnB1dCAtPgogICAgICAgICAgICAgICAgRmlsZU91dHB1dFN0cmVhbShmaWxlKS51c2UgeyBvdXQgLT4KICAgICAgICAgICAgICAgICAgICB2YWwgYnVmID0gQnl0ZUFycmF5KDY0ICogMTAyNCkKICAgICAgICAgICAgICAgICAgICB3aGlsZSAodHJ1ZSkgewogICAgICAgICAgICAgICAgICAgICAgICBpZiAoY2FuY2VsbGVkSWRzLmNvbnRhaW5zKGlkKSkgdGhyb3cgSW50ZXJydXB0ZWRFeGNlcHRpb24oImNhbmNlbGxlZCIpCiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBuID0gaW5wdXQucmVhZChidWYpCiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChuIDwgMCkgYnJlYWsKICAgICAgICAgICAgICAgICAgICAgICAgb3V0LndyaXRlKGJ1ZiwgMCwgbikKICAgICAgICAgICAgICAgICAgICAgICAgZG9uZSArPSBuCiAgICAgICAgICAgICAgICAgICAgICAgIGlmICh0b3RhbCA+IDApIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBwYyA9IChkb25lICogMTAwIC8gdG90YWwpLnRvSW50KCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChwYyAhPSBsYXN0UGMpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBsYXN0UGMgPSBwYwogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFjdGl2ZVtpZF0/LnBjID0gcGMKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBlbWl0KGlkLCAicHJvZ3Jlc3MiKSB7IGl0LnB1dCgicGMiLCBwYykgfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIE5vdGlmaWVyLnByb2dyZXNzKGFwcENvbnRleHQsIGlkLCB0aXRsZSwgcGMpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgY29ubmVjdGlvbnMucmVtb3ZlKGlkKQogICAgICAgICAgICBpZiAoY2FuY2VsbGVkSWRzLmNvbnRhaW5zKGlkKSkgdGhyb3cgSW50ZXJydXB0ZWRFeGNlcHRpb24oImNhbmNlbGxlZCIpCgogICAgICAgICAgICBpZiAoc2hhMjU2LmlzTm90QmxhbmsoKSAmJiAhc2hhMjU2T2YoZmlsZSkuZXF1YWxzKHNoYTI1Ni50cmltKCksIGlnbm9yZUNhc2UgPSB0cnVlKSkgewogICAgICAgICAgICAgICAgYWN0aXZlLnJlbW92ZShpZCkKICAgICAgICAgICAgICAgIE5vdGlmaWVyLmNsZWFyKGFwcENvbnRleHQsIGlkKQogICAgICAgICAgICAgICAgZW1pdChpZCwgImVycm9yIikgeyBpdC5wdXQoIm1zZyIsICLYqNi12YXYqSDYp9mE2YXZhNmBINi62YrYsSDZhdi32KfYqNmC2KkiKSB9CiAgICAgICAgICAgICAgICBmaWxlLmRlbGV0ZSgpCiAgICAgICAgICAgICAgICByZXR1cm4KICAgICAgICAgICAgfQoKICAgICAgICAgICAgdmFsIHBrZyA9IHRyeSB7CiAgICAgICAgICAgICAgICBAU3VwcHJlc3MoIkRFUFJFQ0FUSU9OIikKICAgICAgICAgICAgICAgIGFwcENvbnRleHQucGFja2FnZU1hbmFnZXIuZ2V0UGFja2FnZUFyY2hpdmVJbmZvKGZpbGUuYWJzb2x1dGVQYXRoLCAwKT8ucGFja2FnZU5hbWUgPzogIiIKICAgICAgICAgICAgfSBjYXRjaCAoXzogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICAiIgogICAgICAgICAgICB9CiAgICAgICAgICAgIGFjdGl2ZVtpZF0/LnN0YXRlID0gImluc3RhbGwiCiAgICAgICAgICAgIGFjdGl2ZVtpZF0/LnBjID0gMTAwCiAgICAgICAgICAgIHBlbmRpbmcgPSBQZW5kaW5nKGlkLCBwa2csIFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpLCBmYWxzZSkKICAgICAgICAgICAgZW1pdChpZCwgImluc3RhbGxpbmciKSB7IGl0LnB1dCgicGtnIiwgcGtnKSB9CiAgICAgICAgICAgIE5vdGlmaWVyLmNsZWFyKGFwcENvbnRleHQsIGlkKQoKICAgICAgICAgICAgdmFsIHVyaSA9IEZpbGVQcm92aWRlci5nZXRVcmlGb3JGaWxlKGFwcENvbnRleHQsICJjb20ubWFzLnN0b3JlLmZpbGVwcm92aWRlciIsIGZpbGUpCiAgICAgICAgICAgIHZhbCBpbnRlbnQgPSBJbnRlbnQoSW50ZW50LkFDVElPTl9WSUVXKS5hcHBseSB7CiAgICAgICAgICAgICAgICBzZXREYXRhQW5kVHlwZSh1cmksICJhcHBsaWNhdGlvbi92bmQuYW5kcm9pZC5wYWNrYWdlLWFyY2hpdmUiKQogICAgICAgICAgICAgICAgYWRkRmxhZ3MoSW50ZW50LkZMQUdfR1JBTlRfUkVBRF9VUklfUEVSTUlTU0lPTikKICAgICAgICAgICAgICAgIGFkZEZsYWdzKEludGVudC5GTEFHX0FDVElWSVRZX05FV19UQVNLKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGFjdGl2aXR5LnJ1bk9uVWlUaHJlYWQgewogICAgICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgICAgICBhY3Rpdml0eS5zdGFydEFjdGl2aXR5KGludGVudCkKICAgICAgICAgICAgICAgICAgICBlbWl0KGlkLCAiY29uZmlybSIpCiAgICAgICAgICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgICAgICBwZW5kaW5nID0gbnVsbAogICAgICAgICAgICAgICAgICAgIGFjdGl2ZS5yZW1vdmUoaWQpCiAgICAgICAgICAgICAgICAgICAgZW1pdChpZCwgImVycm9yIikgeyBpdC5wdXQoIm1zZyIsIGUubWVzc2FnZSA/OiAiIikgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfSBjYXRjaCAoZTogSW50ZXJydXB0ZWRFeGNlcHRpb24pIHsKICAgICAgICAgICAgY29ubmVjdGlvbnMucmVtb3ZlKGlkKQogICAgICAgICAgICBhY3RpdmUucmVtb3ZlKGlkKQogICAgICAgICAgICBOb3RpZmllci5jbGVhcihhcHBDb250ZXh0LCBpZCkKICAgICAgICAgICAgZmlsZS5kZWxldGUoKQogICAgICAgICAgICBlbWl0KGlkLCAiY2FuY2VsbGVkIikKICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgY29ubmVjdGlvbnMucmVtb3ZlKGlkKQogICAgICAgICAgICBhY3RpdmUucmVtb3ZlKGlkKQogICAgICAgICAgICBOb3RpZmllci5jbGVhcihhcHBDb250ZXh0LCBpZCkKICAgICAgICAgICAgZW1pdChpZCwgImVycm9yIikgeyBpdC5wdXQoIm1zZyIsIGUubWVzc2FnZSA/OiAiIikgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBzaGEyNTZPZihmaWxlOiBGaWxlKTogU3RyaW5nIHsKICAgICAgICB2YWwgZGlnZXN0ID0gTWVzc2FnZURpZ2VzdC5nZXRJbnN0YW5jZSgiU0hBLTI1NiIpCiAgICAgICAgZmlsZS5pbnB1dFN0cmVhbSgpLnVzZSB7IGlucHV0IC0+CiAgICAgICAgICAgIHZhbCBidWYgPSBCeXRlQXJyYXkoNjQgKiAxMDI0KQogICAgICAgICAgICB3aGlsZSAodHJ1ZSkgewogICAgICAgICAgICAgICAgdmFsIG4gPSBpbnB1dC5yZWFkKGJ1ZikKICAgICAgICAgICAgICAgIGlmIChuIDwgMCkgYnJlYWsKICAgICAgICAgICAgICAgIGRpZ2VzdC51cGRhdGUoYnVmLCAwLCBuKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBkaWdlc3QuZGlnZXN0KCkuam9pblRvU3RyaW5nKCIiKSB7ICIlMDJ4Ii5mb3JtYXQoaXQpIH0KICAgIH0KfQoKLyoqIFNtYWxsIGxvY2FsLW5vdGlmaWNhdGlvbiBoZWxwZXIgKGRvd25sb2FkIHByb2dyZXNzICsgc3RvcmUgbm90aWZpY2F0aW9ucykuICovCm9iamVjdCBOb3RpZmllciB7CiAgICBwcml2YXRlIGNvbnN0IHZhbCBDSEFOTkVMX0lEID0gIm1hc19pbnN0YWxscyIKCiAgICBmdW4gY3JlYXRlQ2hhbm5lbChjb250ZXh0OiBDb250ZXh0KSB7CiAgICAgICAgaWYgKEJ1aWxkLlZFUlNJT04uU0RLX0lOVCA+PSBCdWlsZC5WRVJTSU9OX0NPREVTLk8pIHsKICAgICAgICAgICAgdmFsIG1hbmFnZXIgPSBjb250ZXh0LmdldFN5c3RlbVNlcnZpY2UoTm90aWZpY2F0aW9uTWFuYWdlcjo6Y2xhc3MuamF2YSkKICAgICAgICAgICAgaWYgKG1hbmFnZXIuZ2V0Tm90aWZpY2F0aW9uQ2hhbm5lbChDSEFOTkVMX0lEKSA9PSBudWxsKSB7CiAgICAgICAgICAgICAgICBtYW5hZ2VyLmNyZWF0ZU5vdGlmaWNhdGlvbkNoYW5uZWwoCiAgICAgICAgICAgICAgICAgICAgTm90aWZpY2F0aW9uQ2hhbm5lbChDSEFOTkVMX0lELCAiTUFTIFNUT1JFIiwgTm90aWZpY2F0aW9uTWFuYWdlci5JTVBPUlRBTkNFX0xPVykKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gcHJvZ3Jlc3MoY29udGV4dDogQ29udGV4dCwgaWQ6IFN0cmluZywgdGl0bGU6IFN0cmluZywgcGM6IEludCkgewogICAgICAgIHNob3coY29udGV4dCwgaWQuaGFzaENvZGUoKSwgdGl0bGUsICLYrNin2LHZiiDYp9mE2KrZhtiy2YrZhCAkcGMlIiwgcGMpCiAgICB9CgogICAgZnVuIHNob3coY29udGV4dDogQ29udGV4dCwgdGl0bGU6IFN0cmluZywgYm9keTogU3RyaW5nKSB7CiAgICAgICAgc2hvdyhjb250ZXh0LCAodGl0bGUgKyBib2R5KS5oYXNoQ29kZSgpLCB0aXRsZSwgYm9keSwgbnVsbCkKICAgIH0KCiAgICBmdW4gY2xlYXIoY29udGV4dDogQ29udGV4dCwgaWQ6IFN0cmluZykgewogICAgICAgIGNvbnRleHQuZ2V0U3lzdGVtU2VydmljZShOb3RpZmljYXRpb25NYW5hZ2VyOjpjbGFzcy5qYXZhKS5jYW5jZWwoaWQuaGFzaENvZGUoKSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzaG93KGNvbnRleHQ6IENvbnRleHQsIG5vdGlmSWQ6IEludCwgdGl0bGU6IFN0cmluZywgYm9keTogU3RyaW5nLCBwYzogSW50PykgewogICAgICAgIHZhbCBidWlsZGVyID0gaWYgKEJ1aWxkLlZFUlNJT04uU0RLX0lOVCA+PSBCdWlsZC5WRVJTSU9OX0NPREVTLk8pIHsKICAgICAgICAgICAgYW5kcm9pZC5hcHAuTm90aWZpY2F0aW9uLkJ1aWxkZXIoY29udGV4dCwgQ0hBTk5FTF9JRCkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBAU3VwcHJlc3MoIkRFUFJFQ0FUSU9OIikKICAgICAgICAgICAgYW5kcm9pZC5hcHAuTm90aWZpY2F0aW9uLkJ1aWxkZXIoY29udGV4dCkKICAgICAgICB9CiAgICAgICAgYnVpbGRlci5zZXRTbWFsbEljb24oYW5kcm9pZC5SLmRyYXdhYmxlLnN0YXRfc3lzX2Rvd25sb2FkKQogICAgICAgICAgICAuc2V0Q29udGVudFRpdGxlKHRpdGxlKQogICAgICAgICAgICAuc2V0Q29udGVudFRleHQoYm9keSkKICAgICAgICAgICAgLnNldE9ubHlBbGVydE9uY2UodHJ1ZSkKICAgICAgICBpZiAocGMgIT0gbnVsbCkgYnVpbGRlci5zZXRQcm9ncmVzcygxMDAsIHBjLCBmYWxzZSkKICAgICAgICB0cnkgewogICAgICAgICAgICBjb250ZXh0LmdldFN5c3RlbVNlcnZpY2UoTm90aWZpY2F0aW9uTWFuYWdlcjo6Y2xhc3MuamF2YSkubm90aWZ5KG5vdGlmSWQsIGJ1aWxkZXIuYnVpbGQoKSkKICAgICAgICB9IGNhdGNoIChfOiBTZWN1cml0eUV4Y2VwdGlvbikgewogICAgICAgICAgICAvLyBOb3RpZmljYXRpb25zIGFyZSBvcHRpb25hbDsgdGhlIGluLXBhZ2UgcHJvZ3Jlc3Mgc3RpbGwgd29ya3MuCiAgICAgICAgfQogICAgfQp9Cg==
+package com.mas.store
+
+import android.app.Activity
+import android.app.NotificationChannel
+import android.app.NotificationManager
+import android.content.Context
+import android.content.Intent
+import android.net.Uri
+import android.os.Build
+import android.provider.Settings
+import androidx.core.content.FileProvider
+import org.json.JSONObject
+import java.io.File
+import java.io.FileOutputStream
+import java.net.HttpURLConnection
+import java.net.URL
+import java.security.MessageDigest
+import java.util.concurrent.ConcurrentHashMap
+import java.util.concurrent.Executors
+
+/**
+ * Downloads APK files for the web store and hands them to the system installer.
+ *
+ * This implements the native half of the contract that the store's app.js
+ * already uses through `window.MASAndroid`:
+ *  - install(url, id, title, sha256) starts a background download here.
+ *  - Progress and results are pushed back to the page by calling
+ *    `window.onNativeEvent(jsonString)` with events:
+ *    progress {pc} · installing {pkg} · confirm · done · cancelled ·
+ *    permission · error {msg}
+ *  - getActive() reports downloads still running, cancel(id) aborts one.
+ */
+object ApkInstaller {
+
+    private data class Active(var pc: Int, var state: String)
+    private data class Pending(val id: String, val pkg: String, var launchedAt: Long, var sawPause: Boolean)
+
+    private val active = ConcurrentHashMap<String, Active>()
+    private val cancelledIds = ConcurrentHashMap.newKeySet<String>()
+    private val connections = ConcurrentHashMap<String, HttpURLConnection>()
+    private val executor = Executors.newCachedThreadPool()
+
+    @Volatile private var pending: Pending? = null
+
+    lateinit var appContext: Context
+        private set
+
+    /** Set by MainActivity: receives each event as a JSON string. */
+    var eventSink: ((String) -> Unit)? = null
+
+    fun init(context: Context) {
+        appContext = context.applicationContext
+        Notifier.createChannel(appContext)
+    }
+
+    private fun emit(id: String, type: String, extra: (JSONObject) -> Unit = {}) {
+        val json = JSONObject()
+        json.put("id", id)
+        json.put("type", type)
+        extra(json)
+        eventSink?.invoke(json.toString())
+    }
+
+    fun activeJson(): String {
+        val root = JSONObject()
+        for ((id, a) in active) {
+            val item = JSONObject()
+            item.put("pc", a.pc)
+            item.put("state", a.state)
+            root.put(id, item)
+        }
+        return root.toString()
+    }
+
+    fun install(activity: Activity, url: String, id: String, title: String, sha256: String) {
+        if (active.containsKey(id)) return
+        // Android 8+ requires the "install from this source" grant first.
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O &&
+            !activity.packageManager.canRequestPackageInstalls()
+        ) {
+            emit(id, "permission")
+            try {
+                val settings = Intent(
+                    Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES,
+                    Uri.parse("package:" + activity.packageName)
+                )
+                activity.startActivity(settings)
+            } catch (_: Exception) {
+            }
+            return
+        }
+        cancelledIds.remove(id)
+        active[id] = Active(0, "download")
+        executor.execute { download(activity, url, id, title, sha256) }
+    }
+
+    fun cancel(id: String) {
+        cancelledIds.add(id)
+        connections[id]?.disconnect()
+        if (!active.containsKey(id)) {
+            // Nothing downloading (e.g. the installer prompt is open): close the flow.
+            if (pending?.id == id) pending = null
+            emit(id, "cancelled")
+        }
+        // If a download is running, its loop sees the flag and emits "cancelled".
+    }
+
+    /** Called from MainActivity.onPause so an installer result is not read too early. */
+    fun noteHostPaused() {
+        pending?.sawPause = true
+    }
+
+    /** Called from MainActivity.onResume: did the pending install actually happen? */
+    fun onHostResume() {
+        val p = pending ?: return
+        if (!p.sawPause) return
+        pending = null
+        if (isPackageInstalled(p.pkg)) {
+            emit(p.id, "done")
+            emit("", "pkgchanged")
+        } else {
+            emit(p.id, "cancelled")
+        }
+    }
+
+    private fun isPackageInstalled(pkg: String): Boolean {
+        if (pkg.isBlank()) return false
+        return try {
+            @Suppress("DEPRECATION")
+            appContext.packageManager.getPackageInfo(pkg, 0)
+            true
+        } catch (_: Exception) {
+            false
+        }
+    }
+
+    private fun download(activity: Activity, url: String, id: String, title: String, sha256: String) {
+        val safeId = id.replace(Regex("[^A-Za-z0-9_-]"), "_")
+        val dir = File(appContext.cacheDir, "apks").apply { mkdirs() }
+        val file = File(dir, "$safeId.apk")
+        try {
+            val conn = URL(url).openConnection() as HttpURLConnection
+            conn.instanceFollowRedirects = true
+            conn.connectTimeout = 20000
+            conn.readTimeout = 30000
+            connections[id] = conn
+            conn.connect()
+            if (conn.responseCode !in 200..299) throw Exception("HTTP " + conn.responseCode)
+            val total = conn.contentLengthLong
+            var done = 0L
+            var lastPc = -1
+            conn.inputStream.use { input ->
+                FileOutputStream(file).use { out ->
+                    val buf = ByteArray(64 * 1024)
+                    while (true) {
+                        if (cancelledIds.contains(id)) throw InterruptedException("cancelled")
+                        val n = input.read(buf)
+                        if (n < 0) break
+                        out.write(buf, 0, n)
+                        done += n
+                        if (total > 0) {
+                            val pc = (done * 100 / total).toInt()
+                            if (pc != lastPc) {
+                                lastPc = pc
+                                active[id]?.pc = pc
+                                emit(id, "progress") { it.put("pc", pc) }
+                                Notifier.progress(appContext, id, title, pc)
+                            }
+                        }
+                    }
+                }
+            }
+            connections.remove(id)
+            if (cancelledIds.contains(id)) throw InterruptedException("cancelled")
+
+            if (sha256.isNotBlank() && !sha256Of(file).equals(sha256.trim(), ignoreCase = true)) {
+                active.remove(id)
+                Notifier.clear(appContext, id)
+                emit(id, "error") { it.put("msg", "بصمة الملف غير مطابقة") }
+                file.delete()
+                return
+            }
+
+            val pkg = try {
+                @Suppress("DEPRECATION")
+                appContext.packageManager.getPackageArchiveInfo(file.absolutePath, 0)?.packageName ?: ""
+            } catch (_: Exception) {
+                ""
+            }
+            active[id]?.state = "install"
+            active[id]?.pc = 100
+            pending = Pending(id, pkg, System.currentTimeMillis(), false)
+            emit(id, "installing") { it.put("pkg", pkg) }
+            Notifier.clear(appContext, id)
+
+            val uri = FileProvider.getUriForFile(appContext, "com.mas.store.fileprovider", file)
+            val intent = Intent(Intent.ACTION_VIEW).apply {
+                setDataAndType(uri, "application/vnd.android.package-archive")
+                addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+                addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+            }
+            activity.runOnUiThread {
+                try {
+                    activity.startActivity(intent)
+                    emit(id, "confirm")
+                } catch (e: Exception) {
+                    pending = null
+                    active.remove(id)
+                    emit(id, "error") { it.put("msg", e.message ?: "") }
+                }
+            }
+        } catch (e: InterruptedException) {
+            connections.remove(id)
+            active.remove(id)
+            Notifier.clear(appContext, id)
+            file.delete()
+            emit(id, "cancelled")
+        } catch (e: Exception) {
+            connections.remove(id)
+            active.remove(id)
+            Notifier.clear(appContext, id)
+            emit(id, "error") { it.put("msg", e.message ?: "") }
+        }
+    }
+
+    private fun sha256Of(file: File): String {
+        val digest = MessageDigest.getInstance("SHA-256")
+        file.inputStream().use { input ->
+            val buf = ByteArray(64 * 1024)
+            while (true) {
+                val n = input.read(buf)
+                if (n < 0) break
+                digest.update(buf, 0, n)
+            }
+        }
+        return digest.digest().joinToString("") { "%02x".format(it) }
+    }
+}
+
+/** Small local-notification helper (download progress + store notifications). */
+object Notifier {
+    private const val CHANNEL_ID = "mas_installs"
+
+    fun createChannel(context: Context) {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+            val manager = context.getSystemService(NotificationManager::class.java)
+            if (manager.getNotificationChannel(CHANNEL_ID) == null) {
+                manager.createNotificationChannel(
+                    NotificationChannel(CHANNEL_ID, "MAS STORE", NotificationManager.IMPORTANCE_LOW)
+                )
+            }
+        }
+    }
+
+    fun progress(context: Context, id: String, title: String, pc: Int) {
+        show(context, id.hashCode(), title, "جاري التنزيل $pc%", pc)
+    }
+
+    fun show(context: Context, title: String, body: String) {
+        show(context, (title + body).hashCode(), title, body, null)
+    }
+
+    fun clear(context: Context, id: String) {
+        context.getSystemService(NotificationManager::class.java).cancel(id.hashCode())
+    }
+
+    private fun show(context: Context, notifId: Int, title: String, body: String, pc: Int?) {
+        val builder = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+            android.app.Notification.Builder(context, CHANNEL_ID)
+        } else {
+            @Suppress("DEPRECATION")
+            android.app.Notification.Builder(context)
+        }
+        builder.setSmallIcon(android.R.drawable.stat_sys_download)
+            .setContentTitle(title)
+            .setContentText(body)
+            .setOnlyAlertOnce(true)
+        if (pc != null) builder.setProgress(100, pc, false)
+        try {
+            context.getSystemService(NotificationManager::class.java).notify(notifId, builder.build())
+        } catch (_: SecurityException) {
+            // Notifications are optional; the in-page progress still works.
+        }
+    }
+}
