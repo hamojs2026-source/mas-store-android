@@ -1,1 +1,5 @@
-Ly8gVG9wLWxldmVsIGJ1aWxkIGZpbGUg4oCUIE1BUyBTVE9SRSBBbmRyb2lkIHdyYXBwZXIKcGx1Z2lucyB7CiAgICBpZCgiY29tLmFuZHJvaWQuYXBwbGljYXRpb24iKSB2ZXJzaW9uICI4LjUuMiIgYXBwbHkgZmFsc2UKICAgIGlkKCJvcmcuamV0YnJhaW5zLmtvdGxpbi5hbmRyb2lkIikgdmVyc2lvbiAiMi4wLjIwIiBhcHBseSBmYWxzZQp9Cg==
+// Top-level build file — MAS STORE Android wrapper
+plugins {
+    id("com.android.application") version "8.5.2" apply false
+    id("org.jetbrains.kotlin.android") version "2.0.20" apply false
+}
