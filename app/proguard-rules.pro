@@ -1,1 +1,6 @@
-IyBNQVMgU1RPUkUgd3JhcHBlciDigJQgbm8gY3VzdG9tIFByb0d1YXJkIHJ1bGVzIG5lZWRlZC4KIyBUaGUgTUFTQW5kcm9pZCBKYXZhU2NyaXB0IGJyaWRnZSBpcyBjYWxsZWQgZnJvbSB0aGUgd2ViIHBhZ2UgYnkgbmFtZSwKIyBzbyBrZWVwIGl0cyBtZXRob2RzIGlmIG1pbmlmaWNhdGlvbiBpcyBldmVyIGVuYWJsZWQgZm9yIHJlbGVhc2UgYnVpbGRzLgota2VlcGNsYXNzbWVtYmVycyBjbGFzcyBjb20ubWFzLnN0b3JlLk1hc0FuZHJvaWRCcmlkZ2UgewogICAgQGFuZHJvaWQud2Via2l0LkphdmFzY3JpcHRJbnRlcmZhY2UgPG1ldGhvZHM+Owp9Cg==
+# MAS STORE wrapper — no custom ProGuard rules needed.
+# The MASAndroid JavaScript bridge is called from the web page by name,
+# so keep its methods if minification is ever enabled for release builds.
+-keepclassmembers class com.mas.store.MasAndroidBridge {
+    @android.webkit.JavascriptInterface <methods>;
+}
