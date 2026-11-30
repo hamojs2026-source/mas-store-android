@@ -1,1 +1,283 @@
-cGFja2FnZSBjb20ubWFzLnN0b3JlCgppbXBvcnQgYW5kcm9pZC5hbm5vdGF0aW9uLlN1cHByZXNzTGludAppbXBvcnQgYW5kcm9pZC5hcHAuQWN0aXZpdHkKaW1wb3J0IGFuZHJvaWQuYXBwLkRvd25sb2FkTWFuYWdlcgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudAppbXBvcnQgYW5kcm9pZC5uZXQuVXJpCmltcG9ydCBhbmRyb2lkLm9zLkJ1aWxkCmltcG9ydCBhbmRyb2lkLm9zLkJ1bmRsZQppbXBvcnQgYW5kcm9pZC5vcy5FbnZpcm9ubWVudAppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXcKaW1wb3J0IGFuZHJvaWQud2Via2l0LkNvb2tpZU1hbmFnZXIKaW1wb3J0IGFuZHJvaWQud2Via2l0LlVSTFV0aWwKaW1wb3J0IGFuZHJvaWQud2Via2l0LlZhbHVlQ2FsbGJhY2sKaW1wb3J0IGFuZHJvaWQud2Via2l0LldlYkNocm9tZUNsaWVudAppbXBvcnQgYW5kcm9pZC53ZWJraXQuV2ViUmVzb3VyY2VSZXF1ZXN0CmltcG9ydCBhbmRyb2lkLndlYmtpdC5XZWJTZXR0aW5ncwppbXBvcnQgYW5kcm9pZC53ZWJraXQuV2ViVmlldwppbXBvcnQgYW5kcm9pZC53ZWJraXQuV2ViVmlld0NsaWVudAppbXBvcnQgYW5kcm9pZC53aWRnZXQuUHJvZ3Jlc3NCYXIKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LlRvYXN0CmltcG9ydCBhbmRyb2lkeC5hY3Rpdml0eS5yZXN1bHQuY29udHJhY3QuQWN0aXZpdHlSZXN1bHRDb250cmFjdHMKaW1wb3J0IGFuZHJvaWR4LnN3aXBlcmVmcmVzaGxheW91dC53aWRnZXQuU3dpcGVSZWZyZXNoTGF5b3V0CmltcG9ydCBvcmcuanNvbi5KU09OT2JqZWN0CgovKioKICogTUFTIFNUT1JFIOKAlCBhIGxlYW4gbmF0aXZlIHdyYXBwZXIgYXJvdW5kIHRoZSBsaXZlIHdlYiBzdG9yZS4KICoKICogVGhlIHN0b3JlIGl0c2VsZiBzdGF5cyBvbiB0aGUgd2ViIChodHRwczovL21hcy1zdG9yZS1zaXgudmVyY2VsLmFwcCk7IHRoaXMKICogYWN0aXZpdHkgYWRkcyB3aGF0IGEgYnJvd3NlciBjYW5ub3QgZG8gd2VsbDogZGlyZWN0IEFQSyBkb3dubG9hZHMgd2l0aAogKiBwcm9ncmVzcyBhbmQgb25lLXRhcCBpbnN0YWxsLCBvcGVuaW5nIGluc3RhbGxlZCBhcHBzLCBuYXRpdmUgbm90aWZpY2F0aW9ucwogKiBhbmQgc2hhcmluZyDigJQgYWxsIGV4cG9zZWQgdG8gdGhlIHBhZ2UgYXMgYHdpbmRvdy5NQVNBbmRyb2lkYC4KICovCmNsYXNzIE1haW5BY3Rpdml0eSA6IEFjdGl2aXR5KCkgewoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBTVE9SRV9VUkwgPSAiaHR0cHM6Ly9tYXMtc3RvcmUtc2l4LnZlcmNlbC5hcHAiCiAgICAgICAgY29uc3QgdmFsIFNUT1JFX0hPU1QgPSAibWFzLXN0b3JlLXNpeC52ZXJjZWwuYXBwIgogICAgICAgIC8qKiBTdWZmaXggYWRkZWQgdG8gdGhlIHVzZXIgYWdlbnQ7IHRoZSBwYWdlJ3MgcmVhbCBhcHAgZGV0ZWN0aW9uIGlzIHRoZSBNQVNBbmRyb2lkIGJyaWRnZS4gKi8KICAgICAgICBjb25zdCB2YWwgVUFfU1VGRklYID0gIiBNQVNTdG9yZUFwcC8xLjAiCiAgICB9CgogICAgcHJpdmF0ZSBsYXRlaW5pdCB2YXIgd2ViVmlldzogV2ViVmlldwogICAgcHJpdmF0ZSBsYXRlaW5pdCB2YXIgcHJvZ3Jlc3NCYXI6IFByb2dyZXNzQmFyCiAgICBwcml2YXRlIGxhdGVpbml0IHZhciBzcGxhc2g6IFZpZXcKICAgIHByaXZhdGUgbGF0ZWluaXQgdmFyIHN3aXBlUmVmcmVzaDogU3dpcGVSZWZyZXNoTGF5b3V0CiAgICBwcml2YXRlIHZhciBzcGxhc2hIaWRkZW4gPSBmYWxzZQoKICAgIHByaXZhdGUgdmFyIGZpbGVQYXRoQ2FsbGJhY2s6IFZhbHVlQ2FsbGJhY2s8QXJyYXk8VXJpPj4/ID0gbnVsbAogICAgcHJpdmF0ZSB2YWwgZmlsZUNob29zZXJMYXVuY2hlciA9CiAgICAgICAgcmVnaXN0ZXJGb3JBY3Rpdml0eVJlc3VsdChBY3Rpdml0eVJlc3VsdENvbnRyYWN0cy5TdGFydEFjdGl2aXR5Rm9yUmVzdWx0KCkpIHsgcmVzdWx0IC0+CiAgICAgICAgICAgIHZhbCBkYXRhID0gcmVzdWx0LmRhdGEKICAgICAgICAgICAgdmFsIHVyaXMgPSB3aGVuIHsKICAgICAgICAgICAgICAgIHJlc3VsdC5yZXN1bHRDb2RlICE9IFJFU1VMVF9PSyAtPiBudWxsCiAgICAgICAgICAgICAgICBkYXRhPy5jbGlwRGF0YSAhPSBudWxsIC0+IEFycmF5KGRhdGEuY2xpcERhdGEhIS5pdGVtQ291bnQpIHsgaSAtPiBkYXRhLmNsaXBEYXRhISEuZ2V0SXRlbUF0KGkpLnVyaSB9CiAgICAgICAgICAgICAgICBkYXRhPy5kYXRhICE9IG51bGwgLT4gYXJyYXlPZihkYXRhLmRhdGEhISkKICAgICAgICAgICAgICAgIGVsc2UgLT4gbnVsbAogICAgICAgICAgICB9CiAgICAgICAgICAgIGZpbGVQYXRoQ2FsbGJhY2s/Lm9uUmVjZWl2ZVZhbHVlKHVyaXMpCiAgICAgICAgICAgIGZpbGVQYXRoQ2FsbGJhY2sgPSBudWxsCiAgICAgICAgfQoKICAgIEBTdXBwcmVzc0xpbnQoIlNldEphdmFTY3JpcHRFbmFibGVkIikKICAgIG92ZXJyaWRlIGZ1biBvbkNyZWF0ZShzYXZlZEluc3RhbmNlU3RhdGU6IEJ1bmRsZT8pIHsKICAgICAgICBzdXBlci5vbkNyZWF0ZShzYXZlZEluc3RhbmNlU3RhdGUpCiAgICAgICAgc2V0Q29udGVudFZpZXcoUi5sYXlvdXQuYWN0aXZpdHlfbWFpbikKCiAgICAgICAgQXBrSW5zdGFsbGVyLmluaXQodGhpcykKICAgICAgICBBcGtJbnN0YWxsZXIuZXZlbnRTaW5rID0geyBqc29uIC0+IHB1c2hOYXRpdmVFdmVudChqc29uKSB9CgogICAgICAgIHdlYlZpZXcgPSBmaW5kVmlld0J5SWQoUi5pZC53ZWJWaWV3KQogICAgICAgIHByb2dyZXNzQmFyID0gZmluZFZpZXdCeUlkKFIuaWQucHJvZ3Jlc3NCYXIpCiAgICAgICAgc3BsYXNoID0gZmluZFZpZXdCeUlkKFIuaWQuc3BsYXNoKQogICAgICAgIHN3aXBlUmVmcmVzaCA9IGZpbmRWaWV3QnlJZChSLmlkLnN3aXBlUmVmcmVzaCkKCiAgICAgICAgaWYgKEJ1aWxkLlZFUlNJT04uU0RLX0lOVCA+PSBCdWlsZC5WRVJTSU9OX0NPREVTLlRJUkFNSVNVKSB7CiAgICAgICAgICAgIHJlcXVlc3RQZXJtaXNzaW9ucyhhcnJheU9mKGFuZHJvaWQuTWFuaWZlc3QucGVybWlzc2lvbi5QT1NUX05PVElGSUNBVElPTlMpLCA3KQogICAgICAgIH0KCiAgICAgICAgd2ViVmlldy5zZXR0aW5ncy5hcHBseSB7CiAgICAgICAgICAgIGphdmFTY3JpcHRFbmFibGVkID0gdHJ1ZQogICAgICAgICAgICBkb21TdG9yYWdlRW5hYmxlZCA9IHRydWUKICAgICAgICAgICAgZGF0YWJhc2VFbmFibGVkID0gdHJ1ZQogICAgICAgICAgICBsb2FkV2l0aE92ZXJ2aWV3TW9kZSA9IHRydWUKICAgICAgICAgICAgdXNlV2lkZVZpZXdQb3J0ID0gdHJ1ZQogICAgICAgICAgICBzZXRTdXBwb3J0Wm9vbSh0cnVlKQogICAgICAgICAgICBidWlsdEluWm9vbUNvbnRyb2xzID0gdHJ1ZQogICAgICAgICAgICBkaXNwbGF5Wm9vbUNvbnRyb2xzID0gZmFsc2UKICAgICAgICAgICAgbWVkaWFQbGF5YmFja1JlcXVpcmVzVXNlckdlc3R1cmUgPSBmYWxzZQogICAgICAgICAgICAvLyBBIGRlc2t0b3AtbGlrZSBVQSB3aXRob3V0IHRoZSAiOyB3diIgV2ViVmlldyBtYXJrZXIsIHNvIEdvb2dsZQogICAgICAgICAgICAvLyBPQXV0aCBpcyBmYXIgbGVzcyBsaWtlbHkgdG8gcmVmdXNlIHRoZSBzaWduLWluIHBhZ2UsIHBsdXMgb3VyCiAgICAgICAgICAgIC8vIG93biBzdWZmaXggc28gdGhlIHN0b3JlIGNhbiByZWNvZ25pc2UgdGhlIGFwcCBzaGVsbC4KICAgICAgICAgICAgdXNlckFnZW50U3RyaW5nID0gV2ViU2V0dGluZ3MuZ2V0RGVmYXVsdFVzZXJBZ2VudCh0aGlzQE1haW5BY3Rpdml0eSkKICAgICAgICAgICAgICAgIC5yZXBsYWNlKCI7IHd2IiwgIiIpICsgVUFfU1VGRklYCiAgICAgICAgfQogICAgICAgIENvb2tpZU1hbmFnZXIuZ2V0SW5zdGFuY2UoKS5zZXRBY2NlcHRUaGlyZFBhcnR5Q29va2llcyh3ZWJWaWV3LCB0cnVlKQoKICAgICAgICAvLyBUaGUgY29udHJhY3QgdGhlIGxpdmUgc3RvcmUncyBhcHAuanMgYWxyZWFkeSBsb29rcyBmb3IuCiAgICAgICAgd2ViVmlldy5hZGRKYXZhc2NyaXB0SW50ZXJmYWNlKE1hc0FuZHJvaWRCcmlkZ2UodGhpcyksICJNQVNBbmRyb2lkIikKCiAgICAgICAgd2ViVmlldy53ZWJWaWV3Q2xpZW50ID0gb2JqZWN0IDogV2ViVmlld0NsaWVudCgpIHsKICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIHNob3VsZE92ZXJyaWRlVXJsTG9hZGluZyh2aWV3OiBXZWJWaWV3PywgcmVxdWVzdDogV2ViUmVzb3VyY2VSZXF1ZXN0Pyk6IEJvb2xlYW4gewogICAgICAgICAgICAgICAgdmFsIHVyaSA9IHJlcXVlc3Q/LnVybCA/OiByZXR1cm4gZmFsc2UKICAgICAgICAgICAgICAgIHJldHVybiBoYW5kbGVVcmwodXJpKQogICAgICAgICAgICB9CgogICAgICAgICAgICBARGVwcmVjYXRlZCgiRGVwcmVjYXRlZCBpbiBKYXZhIikKICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIHNob3VsZE92ZXJyaWRlVXJsTG9hZGluZyh2aWV3OiBXZWJWaWV3PywgdXJsOiBTdHJpbmc/KTogQm9vbGVhbiB7CiAgICAgICAgICAgICAgICB2YWwgdXJpID0gdXJsPy5sZXQgeyBVcmkucGFyc2UoaXQpIH0gPzogcmV0dXJuIGZhbHNlCiAgICAgICAgICAgICAgICByZXR1cm4gaGFuZGxlVXJsKHVyaSkKICAgICAgICAgICAgfQoKICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uUGFnZUZpbmlzaGVkKHZpZXc6IFdlYlZpZXc/LCB1cmw6IFN0cmluZz8pIHsKICAgICAgICAgICAgICAgIHN1cGVyLm9uUGFnZUZpbmlzaGVkKHZpZXcsIHVybCkKICAgICAgICAgICAgICAgIHN3aXBlUmVmcmVzaC5pc1JlZnJlc2hpbmcgPSBmYWxzZQogICAgICAgICAgICAgICAgaWYgKCFzcGxhc2hIaWRkZW4pIHsKICAgICAgICAgICAgICAgICAgICBzcGxhc2hIaWRkZW4gPSB0cnVlCiAgICAgICAgICAgICAgICAgICAgc3BsYXNoLnZpc2liaWxpdHkgPSBWaWV3LkdPTkUKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICB3ZWJWaWV3LndlYkNocm9tZUNsaWVudCA9IG9iamVjdCA6IFdlYkNocm9tZUNsaWVudCgpIHsKICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uUHJvZ3Jlc3NDaGFuZ2VkKHZpZXc6IFdlYlZpZXc/LCBuZXdQcm9ncmVzczogSW50KSB7CiAgICAgICAgICAgICAgICBwcm9ncmVzc0Jhci5wcm9ncmVzcyA9IG5ld1Byb2dyZXNzCiAgICAgICAgICAgICAgICBwcm9ncmVzc0Jhci52aXNpYmlsaXR5ID0gaWYgKG5ld1Byb2dyZXNzID49IDEwMCkgVmlldy5HT05FIGVsc2UgVmlldy5WSVNJQkxFCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvblNob3dGaWxlQ2hvb3NlcigKICAgICAgICAgICAgICAgIHdlYlZpZXc6IFdlYlZpZXc/LAogICAgICAgICAgICAgICAgZmlsZVBhdGhDYWxsYmFjazogVmFsdWVDYWxsYmFjazxBcnJheTxVcmk+Pj8sCiAgICAgICAgICAgICAgICBmaWxlQ2hvb3NlclBhcmFtczogRmlsZUNob29zZXJQYXJhbXM/CiAgICAgICAgICAgICk6IEJvb2xlYW4gewogICAgICAgICAgICAgICAgdGhpc0BNYWluQWN0aXZpdHkuZmlsZVBhdGhDYWxsYmFjaz8ub25SZWNlaXZlVmFsdWUobnVsbCkKICAgICAgICAgICAgICAgIHRoaXNATWFpbkFjdGl2aXR5LmZpbGVQYXRoQ2FsbGJhY2sgPSBmaWxlUGF0aENhbGxiYWNrCiAgICAgICAgICAgICAgICByZXR1cm4gdHJ5IHsKICAgICAgICAgICAgICAgICAgICBmaWxlQ2hvb3NlckxhdW5jaGVyLmxhdW5jaChmaWxlQ2hvb3NlclBhcmFtcz8uY3JlYXRlSW50ZW50KCkpCiAgICAgICAgICAgICAgICAgICAgdHJ1ZQogICAgICAgICAgICAgICAgfSBjYXRjaCAoXzogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICAgICAgdGhpc0BNYWluQWN0aXZpdHkuZmlsZVBhdGhDYWxsYmFjayA9IG51bGwKICAgICAgICAgICAgICAgICAgICBmYWxzZQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICAvLyBEb3dubG9hZHMgc3RhcnRlZCBmcm9tIHBsYWluIGxpbmtzICh0aGUgTUFTQW5kcm9pZC5pbnN0YWxsIHBhdGggaXMKICAgICAgICAvLyB0aGUgbWFpbiBvbmUpOiBBUEtzIGdvIHRocm91Z2ggdGhlIHNhbWUgaW5zdGFsbCBmbG93LCBhbnl0aGluZwogICAgICAgIC8vIGVsc2UgZ29lcyB0byB0aGUgc3lzdGVtIERvd25sb2FkTWFuYWdlci4KICAgICAgICB3ZWJWaWV3LnNldERvd25sb2FkTGlzdGVuZXIgeyB1cmwsIF8sIGNvbnRlbnREaXNwb3NpdGlvbiwgbWltZVR5cGUsIF8gLT4KICAgICAgICAgICAgdmFsIGZpbGVOYW1lID0gVVJMVXRpbC5ndWVzc0ZpbGVOYW1lKHVybCwgY29udGVudERpc3Bvc2l0aW9uLCBtaW1lVHlwZSkKICAgICAgICAgICAgaWYgKGZpbGVOYW1lLmxvd2VyY2FzZSgpLmVuZHNXaXRoKCIuYXBrIikgfHwKICAgICAgICAgICAgICAgIG1pbWVUeXBlID09ICJhcHBsaWNhdGlvbi92bmQuYW5kcm9pZC5wYWNrYWdlLWFyY2hpdmUiCiAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgQXBrSW5zdGFsbGVyLmluc3RhbGwodGhpcywgdXJsLCAiZGwiICsgU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCksIGZpbGVOYW1lLCAiIikKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIGRvd25sb2FkV2l0aFN5c3RlbU1hbmFnZXIodXJsLCBmaWxlTmFtZSwgbWltZVR5cGUpCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIHN3aXBlUmVmcmVzaC5zZXRDb2xvclNjaGVtZUNvbG9ycygweEZGMDA3MUUzLnRvSW50KCkpCiAgICAgICAgc3dpcGVSZWZyZXNoLnNldE9uUmVmcmVzaExpc3RlbmVyIHsgd2ViVmlldy5yZWxvYWQoKSB9CiAgICAgICAgd2ViVmlldy5zZXRPblNjcm9sbENoYW5nZUxpc3RlbmVyIHsgXywgXywgc2Nyb2xsWSwgXywgXyAtPgogICAgICAgICAgICBzd2lwZVJlZnJlc2guaXNFbmFibGVkID0gc2Nyb2xsWSA9PSAwCiAgICAgICAgfQoKICAgICAgICB2YWwgc3RhcnRVcmwgPSBpbnRlbnQ/LmRhdGE/LmxldCB7IGRlZXBMaW5rVG9TdG9yZVVybChpdCkgfSA/OiBTVE9SRV9VUkwKICAgICAgICB3ZWJWaWV3LmxvYWRVcmwoc3RhcnRVcmwpCiAgICB9CgogICAgLyoqIFJvdXRlcyBhIFVSTCB0aGUgV2ViVmlldyB3YW50cyB0byBvcGVuLiBSZXR1cm5zIHRydWUgd2hlbiBoYW5kbGVkIG91dHNpZGUgdGhlIHBhZ2UuICovCiAgICBwcml2YXRlIGZ1biBoYW5kbGVVcmwodXJpOiBVcmkpOiBCb29sZWFuIHsKICAgICAgICB2YWwgc2NoZW1lID0gdXJpLnNjaGVtZT8ubG93ZXJjYXNlKCkgPzogcmV0dXJuIGZhbHNlCiAgICAgICAgd2hlbiAoc2NoZW1lKSB7CiAgICAgICAgICAgICJ0ZWwiLCAibWFpbHRvIiwgInNtcyIsICJnZW8iLCAid2hhdHNhcHAiLCAibWFya2V0IiAtPiB7CiAgICAgICAgICAgICAgICBvcGVuRXh0ZXJuYWwodXJpLnRvU3RyaW5nKCkpCiAgICAgICAgICAgICAgICByZXR1cm4gdHJ1ZQogICAgICAgICAgICB9CiAgICAgICAgICAgICJpbnRlbnQiIC0+IHsKICAgICAgICAgICAgICAgIHJldHVybiB0cnkgewogICAgICAgICAgICAgICAgICAgIHZhbCBpbnRlbnQgPSBJbnRlbnQucGFyc2VVcmkodXJpLnRvU3RyaW5nKCksIEludGVudC5VUklfSU5URU5UX1NDSEVNRSkKICAgICAgICAgICAgICAgICAgICBpbnRlbnQuYWRkRmxhZ3MoSW50ZW50LkZMQUdfQUNUSVZJVFlfTkVXX1RBU0spCiAgICAgICAgICAgICAgICAgICAgc3RhcnRBY3Rpdml0eShpbnRlbnQpCiAgICAgICAgICAgICAgICAgICAgdHJ1ZQogICAgICAgICAgICAgICAgfSBjYXRjaCAoXzogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICAgICAgdHJ1ZQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgICJtYXNzdG9yZSIgLT4gewogICAgICAgICAgICAgICAgLy8gR29vZ2xlIHNpZ24taW4gY2FsbGJhY2s6IGhhbmQgdGhlIGF1dGggcmVzdWx0IGJhY2sgdG8gdGhlIHN0b3JlIHBhZ2UuCiAgICAgICAgICAgICAgICBkZWVwTGlua1RvU3RvcmVVcmwodXJpKT8ubGV0IHsgd2ViVmlldy5sb2FkVXJsKGl0KSB9CiAgICAgICAgICAgICAgICByZXR1cm4gdHJ1ZQogICAgICAgICAgICB9CiAgICAgICAgICAgICJodHRwIiwgImh0dHBzIiAtPiB7CiAgICAgICAgICAgICAgICB2YWwgaG9zdCA9IHVyaS5ob3N0ID86ICIiCiAgICAgICAgICAgICAgICB2YWwgaW5zaWRlID0gaG9zdCA9PSBTVE9SRV9IT1NUIHx8CiAgICAgICAgICAgICAgICAgICAgaG9zdC5lbmRzV2l0aCgiLnN1cGFiYXNlLmNvIikgfHwKICAgICAgICAgICAgICAgICAgICBob3N0ID09ICJhY2NvdW50cy5nb29nbGUuY29tIgogICAgICAgICAgICAgICAgaWYgKGluc2lkZSkgcmV0dXJuIGZhbHNlCiAgICAgICAgICAgICAgICBvcGVuRXh0ZXJuYWwodXJpLnRvU3RyaW5nKCkpCiAgICAgICAgICAgICAgICByZXR1cm4gdHJ1ZQogICAgICAgICAgICB9CiAgICAgICAgICAgIGVsc2UgLT4gewogICAgICAgICAgICAgICAgb3BlbkV4dGVybmFsKHVyaS50b1N0cmluZygpKQogICAgICAgICAgICAgICAgcmV0dXJuIHRydWUKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBvcGVuRXh0ZXJuYWwodXJsOiBTdHJpbmcpIHsKICAgICAgICB0cnkgewogICAgICAgICAgICBzdGFydEFjdGl2aXR5KEludGVudChJbnRlbnQuQUNUSU9OX1ZJRVcsIFVyaS5wYXJzZSh1cmwpKS5hZGRGbGFncyhJbnRlbnQuRkxBR19BQ1RJVklUWV9ORVdfVEFTSykpCiAgICAgICAgfSBjYXRjaCAoXzogRXhjZXB0aW9uKSB7CiAgICAgICAgfQogICAgfQoKICAgIC8qKiBNYXBzIGFuIGluY29taW5nIGRlZXAgbGluayB0byB0aGUgc3RvcmUgVVJMIHRoZSBXZWJWaWV3IHNob3VsZCBzaG93LiAqLwogICAgcHJpdmF0ZSBmdW4gZGVlcExpbmtUb1N0b3JlVXJsKHVyaTogVXJpKTogU3RyaW5nPyB7CiAgICAgICAgcmV0dXJuIHdoZW4gewogICAgICAgICAgICB1cmkuc2NoZW1lID09ICJtYXNzdG9yZSIgLT4gewogICAgICAgICAgICAgICAgdmFsIGZyYWdtZW50ID0gdXJpLmZyYWdtZW50CiAgICAgICAgICAgICAgICBpZiAoZnJhZ21lbnQuaXNOdWxsT3JCbGFuaygpKSBTVE9SRV9VUkwgZWxzZSAiJFNUT1JFX1VSTCMkZnJhZ21lbnQiCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdXJpLnNjaGVtZSA9PSAiaHR0cHMiICYmIHVyaS5ob3N0ID09IFNUT1JFX0hPU1QgLT4gdXJpLnRvU3RyaW5nKCkKICAgICAgICAgICAgZWxzZSAtPiBudWxsCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGRvd25sb2FkV2l0aFN5c3RlbU1hbmFnZXIodXJsOiBTdHJpbmcsIGZpbGVOYW1lOiBTdHJpbmcsIG1pbWVUeXBlOiBTdHJpbmc/KSB7CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgdmFsIHJlcXVlc3QgPSBEb3dubG9hZE1hbmFnZXIuUmVxdWVzdChVcmkucGFyc2UodXJsKSkuYXBwbHkgewogICAgICAgICAgICAgICAgc2V0VGl0bGUoZmlsZU5hbWUpCiAgICAgICAgICAgICAgICBpZiAoIW1pbWVUeXBlLmlzTnVsbE9yQmxhbmsoKSkgc2V0TWltZVR5cGUobWltZVR5cGUpCiAgICAgICAgICAgICAgICBzZXROb3RpZmljYXRpb25WaXNpYmlsaXR5KERvd25sb2FkTWFuYWdlci5SZXF1ZXN0LlZJU0lCSUxJVFlfVklTSUJMRV9OT1RJRllfQ09NUExFVEVEKQogICAgICAgICAgICAgICAgc2V0RGVzdGluYXRpb25JbkV4dGVybmFsUHVibGljRGlyKEVudmlyb25tZW50LkRJUkVDVE9SWV9ET1dOTE9BRFMsIGZpbGVOYW1lKQogICAgICAgICAgICAgICAgdmFsIGNvb2tpZSA9IENvb2tpZU1hbmFnZXIuZ2V0SW5zdGFuY2UoKS5nZXRDb29raWUodXJsKQogICAgICAgICAgICAgICAgaWYgKCFjb29raWUuaXNOdWxsT3JCbGFuaygpKSBhZGRSZXF1ZXN0SGVhZGVyKCJDb29raWUiLCBjb29raWUpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgZ2V0U3lzdGVtU2VydmljZShEb3dubG9hZE1hbmFnZXI6OmNsYXNzLmphdmEpLmVucXVldWUocmVxdWVzdCkKICAgICAgICAgICAgVG9hc3QubWFrZVRleHQodGhpcywgItio2K/YoyDYp9mE2KrZhtiy2YrZhDogJGZpbGVOYW1lIiwgVG9hc3QuTEVOR1RIX1NIT1JUKS5zaG93KCkKICAgICAgICB9IGNhdGNoIChfOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgb3BlbkV4dGVybmFsKHVybCkKICAgICAgICB9CiAgICB9CgogICAgLyoqIFB1c2hlcyBvbmUgbmF0aXZlIGV2ZW50IGludG8gdGhlIHBhZ2UsIGV4YWN0bHkgYXMgaXRzIG9uTmF0aXZlRXZlbnQgZXhwZWN0cy4gKi8KICAgIHByaXZhdGUgZnVuIHB1c2hOYXRpdmVFdmVudChqc29uOiBTdHJpbmcpIHsKICAgICAgICBydW5PblVpVGhyZWFkIHsKICAgICAgICAgICAgaWYgKHRoaXM6OndlYlZpZXcuaXNJbml0aWFsaXplZCkgewogICAgICAgICAgICAgICAgd2ViVmlldy5ldmFsdWF0ZUphdmFzY3JpcHQoCiAgICAgICAgICAgICAgICAgICAgImlmKHdpbmRvdy5vbk5hdGl2ZUV2ZW50KXt3aW5kb3cub25OYXRpdmVFdmVudCgiICsgSlNPTk9iamVjdC5xdW90ZShqc29uKSArICIpfSIsCiAgICAgICAgICAgICAgICAgICAgbnVsbAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbk5ld0ludGVudChpbnRlbnQ6IEludGVudCkgewogICAgICAgIHN1cGVyLm9uTmV3SW50ZW50KGludGVudCkKICAgICAgICBzZXRJbnRlbnQoaW50ZW50KQogICAgICAgIGludGVudC5kYXRhPy5sZXQgeyBkZWVwTGlua1RvU3RvcmVVcmwoaXQpPy5sZXQgeyB1cmwgLT4gd2ViVmlldy5sb2FkVXJsKHVybCkgfSB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uUmVzdW1lKCkgewogICAgICAgIHN1cGVyLm9uUmVzdW1lKCkKICAgICAgICB3ZWJWaWV3Lm9uUmVzdW1lKCkKICAgICAgICBBcGtJbnN0YWxsZXIub25Ib3N0UmVzdW1lKCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25QYXVzZSgpIHsKICAgICAgICBBcGtJbnN0YWxsZXIubm90ZUhvc3RQYXVzZWQoKQogICAgICAgIHdlYlZpZXcub25QYXVzZSgpCiAgICAgICAgc3VwZXIub25QYXVzZSgpCiAgICB9CgogICAgQERlcHJlY2F0ZWQoIkRlcHJlY2F0ZWQgaW4gSmF2YSIpCiAgICBvdmVycmlkZSBmdW4gb25CYWNrUHJlc3NlZCgpIHsKICAgICAgICBpZiAodGhpczo6d2ViVmlldy5pc0luaXRpYWxpemVkICYmIHdlYlZpZXcuY2FuR29CYWNrKCkpIHdlYlZpZXcuZ29CYWNrKCkgZWxzZSBzdXBlci5vbkJhY2tQcmVzc2VkKCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25EZXN0cm95KCkgewogICAgICAgIGlmICh0aGlzOjp3ZWJWaWV3LmlzSW5pdGlhbGl6ZWQpIHdlYlZpZXcuZGVzdHJveSgpCiAgICAgICAgc3VwZXIub25EZXN0cm95KCkKICAgIH0KfQo=
+package com.mas.store
+
+import android.annotation.SuppressLint
+import android.app.Activity
+import android.app.DownloadManager
+import android.content.Intent
+import android.net.Uri
+import android.os.Build
+import android.os.Bundle
+import android.os.Environment
+import android.view.View
+import android.webkit.CookieManager
+import android.webkit.URLUtil
+import android.webkit.ValueCallback
+import android.webkit.WebChromeClient
+import android.webkit.WebResourceRequest
+import android.webkit.WebSettings
+import android.webkit.WebView
+import android.webkit.WebViewClient
+import android.widget.ProgressBar
+import android.widget.Toast
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+import org.json.JSONObject
+
+/**
+ * MAS STORE — a lean native wrapper around the live web store.
+ *
+ * The store itself stays on the web (https://mas-store-six.vercel.app); this
+ * activity adds what a browser cannot do well: direct APK downloads with
+ * progress and one-tap install, opening installed apps, native notifications
+ * and sharing — all exposed to the page as `window.MASAndroid`.
+ */
+class MainActivity : Activity() {
+
+    companion object {
+        const val STORE_URL = "https://mas-store-six.vercel.app"
+        const val STORE_HOST = "mas-store-six.vercel.app"
+        /** Suffix added to the user agent; the page's real app detection is the MASAndroid bridge. */
+        const val UA_SUFFIX = " MASStoreApp/1.0"
+    }
+
+    private lateinit var webView: WebView
+    private lateinit var progressBar: ProgressBar
+    private lateinit var splash: View
+    private lateinit var swipeRefresh: SwipeRefreshLayout
+    private var splashHidden = false
+
+    private var filePathCallback: ValueCallback<Array<Uri>>? = null
+    private val fileChooserLauncher =
+        registerForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
+            val data = result.data
+            val uris = when {
+                result.resultCode != RESULT_OK -> null
+                data?.clipData != null -> Array(data.clipData!!.itemCount) { i -> data.clipData!!.getItemAt(i).uri }
+                data?.data != null -> arrayOf(data.data!!)
+                else -> null
+            }
+            filePathCallback?.onReceiveValue(uris)
+            filePathCallback = null
+        }
+
+    @SuppressLint("SetJavaScriptEnabled")
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContentView(R.layout.activity_main)
+
+        ApkInstaller.init(this)
+        ApkInstaller.eventSink = { json -> pushNativeEvent(json) }
+
+        webView = findViewById(R.id.webView)
+        progressBar = findViewById(R.id.progressBar)
+        splash = findViewById(R.id.splash)
+        swipeRefresh = findViewById(R.id.swipeRefresh)
+
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+            requestPermissions(arrayOf(android.Manifest.permission.POST_NOTIFICATIONS), 7)
+        }
+
+        webView.settings.apply {
+            javaScriptEnabled = true
+            domStorageEnabled = true
+            databaseEnabled = true
+            loadWithOverviewMode = true
+            useWideViewPort = true
+            setSupportZoom(true)
+            builtInZoomControls = true
+            displayZoomControls = false
+            mediaPlaybackRequiresUserGesture = false
+            // A desktop-like UA without the "; wv" WebView marker, so Google
+            // OAuth is far less likely to refuse the sign-in page, plus our
+            // own suffix so the store can recognise the app shell.
+            userAgentString = WebSettings.getDefaultUserAgent(this@MainActivity)
+                .replace("; wv", "") + UA_SUFFIX
+        }
+        CookieManager.getInstance().setAcceptThirdPartyCookies(webView, true)
+
+        // The contract the live store's app.js already looks for.
+        webView.addJavascriptInterface(MasAndroidBridge(this), "MASAndroid")
+
+        webView.webViewClient = object : WebViewClient() {
+            override fun shouldOverrideUrlLoading(view: WebView?, request: WebResourceRequest?): Boolean {
+                val uri = request?.url ?: return false
+                return handleUrl(uri)
+            }
+
+            @Deprecated("Deprecated in Java")
+            override fun shouldOverrideUrlLoading(view: WebView?, url: String?): Boolean {
+                val uri = url?.let { Uri.parse(it) } ?: return false
+                return handleUrl(uri)
+            }
+
+            override fun onPageFinished(view: WebView?, url: String?) {
+                super.onPageFinished(view, url)
+                swipeRefresh.isRefreshing = false
+                if (!splashHidden) {
+                    splashHidden = true
+                    splash.visibility = View.GONE
+                }
+            }
+        }
+        webView.webChromeClient = object : WebChromeClient() {
+            override fun onProgressChanged(view: WebView?, newProgress: Int) {
+                progressBar.progress = newProgress
+                progressBar.visibility = if (newProgress >= 100) View.GONE else View.VISIBLE
+            }
+
+            override fun onShowFileChooser(
+                webView: WebView?,
+                filePathCallback: ValueCallback<Array<Uri>>?,
+                fileChooserParams: FileChooserParams?
+            ): Boolean {
+                this@MainActivity.filePathCallback?.onReceiveValue(null)
+                this@MainActivity.filePathCallback = filePathCallback
+                return try {
+                    fileChooserLauncher.launch(fileChooserParams?.createIntent())
+                    true
+                } catch (_: Exception) {
+                    this@MainActivity.filePathCallback = null
+                    false
+                }
+            }
+        }
+
+        // Downloads started from plain links (the MASAndroid.install path is
+        // the main one): APKs go through the same install flow, anything
+        // else goes to the system DownloadManager.
+        webView.setDownloadListener { url, _, contentDisposition, mimeType, _ ->
+            val fileName = URLUtil.guessFileName(url, contentDisposition, mimeType)
+            if (fileName.lowercase().endsWith(".apk") ||
+                mimeType == "application/vnd.android.package-archive"
+            ) {
+                ApkInstaller.install(this, url, "dl" + System.currentTimeMillis(), fileName, "")
+            } else {
+                downloadWithSystemManager(url, fileName, mimeType)
+            }
+        }
+
+        swipeRefresh.setColorSchemeColors(0xFF0071E3.toInt())
+        swipeRefresh.setOnRefreshListener { webView.reload() }
+        webView.setOnScrollChangeListener { _, _, scrollY, _, _ ->
+            swipeRefresh.isEnabled = scrollY == 0
+        }
+
+        val startUrl = intent?.data?.let { deepLinkToStoreUrl(it) } ?: STORE_URL
+        webView.loadUrl(startUrl)
+    }
+
+    /** Routes a URL the WebView wants to open. Returns true when handled outside the page. */
+    private fun handleUrl(uri: Uri): Boolean {
+        val scheme = uri.scheme?.lowercase() ?: return false
+        when (scheme) {
+            "tel", "mailto", "sms", "geo", "whatsapp", "market" -> {
+                openExternal(uri.toString())
+                return true
+            }
+            "intent" -> {
+                return try {
+                    val intent = Intent.parseUri(uri.toString(), Intent.URI_INTENT_SCHEME)
+                    intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                    startActivity(intent)
+                    true
+                } catch (_: Exception) {
+                    true
+                }
+            }
+            "masstore" -> {
+                // Google sign-in callback: hand the auth result back to the store page.
+                deepLinkToStoreUrl(uri)?.let { webView.loadUrl(it) }
+                return true
+            }
+            "http", "https" -> {
+                val host = uri.host ?: ""
+                val inside = host == STORE_HOST ||
+                    host.endsWith(".supabase.co") ||
+                    host == "accounts.google.com"
+                if (inside) return false
+                openExternal(uri.toString())
+                return true
+            }
+            else -> {
+                openExternal(uri.toString())
+                return true
+            }
+        }
+    }
+
+    private fun openExternal(url: String) {
+        try {
+            startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+        } catch (_: Exception) {
+        }
+    }
+
+    /** Maps an incoming deep link to the store URL the WebView should show. */
+    private fun deepLinkToStoreUrl(uri: Uri): String? {
+        return when {
+            uri.scheme == "masstore" -> {
+                val fragment = uri.fragment
+                if (fragment.isNullOrBlank()) STORE_URL else "$STORE_URL#$fragment"
+            }
+            uri.scheme == "https" && uri.host == STORE_HOST -> uri.toString()
+            else -> null
+        }
+    }
+
+    private fun downloadWithSystemManager(url: String, fileName: String, mimeType: String?) {
+        try {
+            val request = DownloadManager.Request(Uri.parse(url)).apply {
+                setTitle(fileName)
+                if (!mimeType.isNullOrBlank()) setMimeType(mimeType)
+                setNotificationVisibility(DownloadManager.Request.VISIBILITY_VISIBLE_NOTIFY_COMPLETED)
+                setDestinationInExternalPublicDir(Environment.DIRECTORY_DOWNLOADS, fileName)
+                val cookie = CookieManager.getInstance().getCookie(url)
+                if (!cookie.isNullOrBlank()) addRequestHeader("Cookie", cookie)
+            }
+            getSystemService(DownloadManager::class.java).enqueue(request)
+            Toast.makeText(this, "بدأ التنزيل: $fileName", Toast.LENGTH_SHORT).show()
+        } catch (_: Exception) {
+            openExternal(url)
+        }
+    }
+
+    /** Pushes one native event into the page, exactly as its onNativeEvent expects. */
+    private fun pushNativeEvent(json: String) {
+        runOnUiThread {
+            if (this::webView.isInitialized) {
+                webView.evaluateJavascript(
+                    "if(window.onNativeEvent){window.onNativeEvent(" + JSONObject.quote(json) + ")}",
+                    null
+                )
+            }
+        }
+    }
+
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        setIntent(intent)
+        intent.data?.let { deepLinkToStoreUrl(it)?.let { url -> webView.loadUrl(url) } }
+    }
+
+    override fun onResume() {
+        super.onResume()
+        webView.onResume()
+        ApkInstaller.onHostResume()
+    }
+
+    override fun onPause() {
+        ApkInstaller.noteHostPaused()
+        webView.onPause()
+        super.onPause()
+    }
+
+    @Deprecated("Deprecated in Java")
+    override fun onBackPressed() {
+        if (this::webView.isInitialized && webView.canGoBack()) webView.goBack() else super.onBackPressed()
+    }
+
+    override fun onDestroy() {
+        if (this::webView.isInitialized) webView.destroy()
+        super.onDestroy()
+    }
+}
