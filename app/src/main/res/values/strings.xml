@@ -1,1 +1,5 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlcz4KICAgIDxzdHJpbmcgbmFtZT0iYXBwX25hbWUiPk1BUyBTVE9SRTwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJub3RpZl9jaGFubmVsX2luc3RhbGxzIj7YqtmG2LLZitmE2KfYqiDZiNiq2KvYqNmK2KrYp9iqIE1BUyBTVE9SRTwvc3RyaW5nPgo8L3Jlc291cmNlcz4K
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MAS STORE</string>
+    <string name="notif_channel_installs">تنزيلات وتثبيتات MAS STORE</string>
+</resources>
