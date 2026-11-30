@@ -1,1 +1,27 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBBZGFwdGl2ZSBpY29uIGZvcmVncm91bmQ6IGEgc2ltcGxlIHdoaXRlIHNob3BwaW5nIGJhZyB3aXRoIGFuICJNIiBvbiBpdCwKICAgICBkcmF3biBpbnNpZGUgdGhlIGFkYXB0aXZlLWljb24gc2FmZSB6b25lIG9mIHRoZSAxMDh4MTA4IHZpZXdwb3J0LiAtLT4KPHZlY3RvciB4bWxuczphbmRyb2lkPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzL2FuZHJvaWQiCiAgICBhbmRyb2lkOndpZHRoPSIxMDhkcCIKICAgIGFuZHJvaWQ6aGVpZ2h0PSIxMDhkcCIKICAgIGFuZHJvaWQ6dmlld3BvcnRXaWR0aD0iMTA4IgogICAgYW5kcm9pZDp2aWV3cG9ydEhlaWdodD0iMTA4Ij4KICAgIDwhLS0gYmFnIGJvZHkgLS0+CiAgICA8cGF0aAogICAgICAgIGFuZHJvaWQ6ZmlsbENvbG9yPSIjRkZGRkZGIgogICAgICAgIGFuZHJvaWQ6cGF0aERhdGE9Ik0zMyw0MiBMNzUsNDIgTDc5LDg0IFE3OSw4OCA3NSw4OCBMMzMsODggUTI5LDg4IDI5LDg0IFoiIC8+CiAgICA8IS0tIGJhZyBoYW5kbGUgLS0+CiAgICA8cGF0aAogICAgICAgIGFuZHJvaWQ6ZmlsbENvbG9yPSIjMDAwMDAwMDAiCiAgICAgICAgYW5kcm9pZDpwYXRoRGF0YT0iTTQzLDQyIEw0MywzNiBRNDMsMjcgNTQsMjcgUTY1LDI3IDY1LDM2IEw2NSw0MiIKICAgICAgICBhbmRyb2lkOnN0cm9rZVdpZHRoPSI0LjUiCiAgICAgICAgYW5kcm9pZDpzdHJva2VDb2xvcj0iI0ZGRkZGRiIgLz4KICAgIDwhLS0gbGV0dGVyIE0gY3V0IGludG8gdGhlIGJhZyAoZHJhd24gaW4gdGhlIGJhY2tncm91bmQgYmx1ZSkgLS0+CiAgICA8cGF0aAogICAgICAgIGFuZHJvaWQ6ZmlsbENvbG9yPSIjMDAwMDAwMDAiCiAgICAgICAgYW5kcm9pZDpwYXRoRGF0YT0iTTQyLDc0IEw0Miw1OCBMNTQsNjggTDY2LDU4IEw2Niw3NCIKICAgICAgICBhbmRyb2lkOnN0cm9rZVdpZHRoPSI0LjUiCiAgICAgICAgYW5kcm9pZDpzdHJva2VDb2xvcj0iIzAwNzFFMyIKICAgICAgICBhbmRyb2lkOnN0cm9rZUxpbmVDYXA9InJvdW5kIgogICAgICAgIGFuZHJvaWQ6c3Ryb2tlTGluZUpvaW49InJvdW5kIiAvPgo8L3ZlY3Rvcj4K
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Adaptive icon foreground: a simple white shopping bag with an "M" on it,
+     drawn inside the adaptive-icon safe zone of the 108x108 viewport. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- bag body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M33,42 L75,42 L79,84 Q79,88 75,88 L33,88 Q29,88 29,84 Z" />
+    <!-- bag handle -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M43,42 L43,36 Q43,27 54,27 Q65,27 65,36 L65,42"
+        android:strokeWidth="4.5"
+        android:strokeColor="#FFFFFF" />
+    <!-- letter M cut into the bag (drawn in the background blue) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M42,74 L42,58 L54,68 L66,58 L66,74"
+        android:strokeWidth="4.5"
+        android:strokeColor="#0071E3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>
