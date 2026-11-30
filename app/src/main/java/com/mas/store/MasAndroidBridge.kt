@@ -1,1 +1,138 @@
-cGFja2FnZSBjb20ubWFzLnN0b3JlCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudAppbXBvcnQgYW5kcm9pZC5uZXQuVXJpCmltcG9ydCBhbmRyb2lkLndlYmtpdC5KYXZhc2NyaXB0SW50ZXJmYWNlCmltcG9ydCBqYXZhLnV0aWwuVVVJRAoKLyoqCiAqIFRoZSBKYXZhU2NyaXB0IGJyaWRnZSBleHBvc2VkIHRvIHRoZSBzdG9yZSBwYWdlIGFzIGB3aW5kb3cuTUFTQW5kcm9pZGAuCiAqCiAqIElNUE9SVEFOVDogdGhpcyBuYW1lIGFuZCB0aGVzZSBtZXRob2Qgc2lnbmF0dXJlcyBhcmUgdGhlIGV4YWN0IGNvbnRyYWN0IHRoZQogKiBsaXZlIHN0b3JlJ3MgYXBwLmpzIGFscmVhZHkgY2FsbHMgKGl0IGNoZWNrcyBgd2luZG93Lk1BU0FuZHJvaWRgIGFuZCBjYWxscwogKiBpbnN0YWxsIC8gb3BlbiAvIGlzSW5zdGFsbGVkIC8gZ2V0QWN0aXZlIC8gY2FuY2VsIC8gb3BlblNpdGUgLyBvcGVuRXh0ZXJuYWwgLwogKiBub3RpZnkgLyBzZXROb3RpZnkgLyBnZXRWZXJzaW9uIC8gZ2V0VmVyc2lvbkNvZGUgLyBnZXRGY21Ub2tlbiAvCiAqIGdldERldmljZUlkIC8gc2hhcmUpLiBJZiBhcHAuanMgZXZlciBjaGFuZ2VzIHRoZSBtYXJrZXIgaXQgbG9va3MgZm9yLAogKiByZW5hbWUgdGhlIGludGVyZmFjZSBoZXJlIChNYWluQWN0aXZpdHkuYWRkSmF2YXNjcmlwdEludGVyZmFjZSkgYW5kIHRoZQogKiBtZXRob2RzIHRvIG1hdGNoIOKAlCB0aGUgcGFnZSBkZXRlY3RzIHRoZSBhcHAgb25seSB0aHJvdWdoIHRoaXMgb2JqZWN0LgogKi8KY2xhc3MgTWFzQW5kcm9pZEJyaWRnZShwcml2YXRlIHZhbCBhY3Rpdml0eTogTWFpbkFjdGl2aXR5KSB7CgogICAgcHJpdmF0ZSB2YWwgcHJlZnMgYnkgbGF6eSB7CiAgICAgICAgYWN0aXZpdHkuZ2V0U2hhcmVkUHJlZmVyZW5jZXMoIm1hc19zdG9yZSIsIGFuZHJvaWQuY29udGVudC5Db250ZXh0Lk1PREVfUFJJVkFURSkKICAgIH0KCiAgICAvLyAtLS0tLSBBUEsgaW5zdGFsbCBmbG93IChoYW5kbGVkIGJ5IEFwa0luc3RhbGxlcikgLS0tLS0KCiAgICBASmF2YXNjcmlwdEludGVyZmFjZQogICAgZnVuIGluc3RhbGwodXJsOiBTdHJpbmcsIGlkOiBTdHJpbmcsIHRpdGxlOiBTdHJpbmcsIHNoYTI1NjogU3RyaW5nPykgewogICAgICAgIGFjdGl2aXR5LnJ1bk9uVWlUaHJlYWQgewogICAgICAgICAgICBBcGtJbnN0YWxsZXIuaW5zdGFsbChhY3Rpdml0eSwgdXJsLCBpZCwgdGl0bGUsIHNoYTI1NiA/OiAiIikKICAgICAgICB9CiAgICB9CgogICAgQEphdmFzY3JpcHRJbnRlcmZhY2UKICAgIGZ1biBjYW5jZWwoaWQ6IFN0cmluZykgewogICAgICAgIEFwa0luc3RhbGxlci5jYW5jZWwoaWQpCiAgICB9CgogICAgQEphdmFzY3JpcHRJbnRlcmZhY2UKICAgIGZ1biBnZXRBY3RpdmUoKTogU3RyaW5nID0gQXBrSW5zdGFsbGVyLmFjdGl2ZUpzb24oKQoKICAgIC8vIC0tLS0tIEluc3RhbGxlZCBhcHBzIC0tLS0tCgogICAgQEphdmFzY3JpcHRJbnRlcmZhY2UKICAgIGZ1biBpc0luc3RhbGxlZChwa2c6IFN0cmluZyk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiB0cnkgewogICAgICAgICAgICBAU3VwcHJlc3MoIkRFUFJFQ0FUSU9OIikKICAgICAgICAgICAgYWN0aXZpdHkucGFja2FnZU1hbmFnZXIuZ2V0UGFja2FnZUluZm8ocGtnLCAwKQogICAgICAgICAgICB0cnVlCiAgICAgICAgfSBjYXRjaCAoXzogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIGZhbHNlCiAgICAgICAgfQogICAgfQoKICAgIEBKYXZhc2NyaXB0SW50ZXJmYWNlCiAgICBmdW4gb3Blbihwa2c6IFN0cmluZyk6IEJvb2xlYW4gewogICAgICAgIHZhbCBpbnRlbnQgPSBhY3Rpdml0eS5wYWNrYWdlTWFuYWdlci5nZXRMYXVuY2hJbnRlbnRGb3JQYWNrYWdlKHBrZykgPzogcmV0dXJuIGZhbHNlCiAgICAgICAgcmV0dXJuIHRyeSB7CiAgICAgICAgICAgIGFjdGl2aXR5LnN0YXJ0QWN0aXZpdHkoaW50ZW50KQogICAgICAgICAgICB0cnVlCiAgICAgICAgfSBjYXRjaCAoXzogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIGZhbHNlCiAgICAgICAgfQogICAgfQoKICAgIC8vIC0tLS0tIE9wZW5pbmcgdGhpbmdzIC0tLS0tCgogICAgLyoqIFVzZWQgYnkgdGhlIHBhZ2UgZm9yIEdvb2dsZSBzaWduLWluOiB0aGUgT0F1dGggcGFnZSBvcGVucyBpbiB0aGUgcmVhbCBicm93c2VyLiAqLwogICAgQEphdmFzY3JpcHRJbnRlcmZhY2UKICAgIGZ1biBvcGVuRXh0ZXJuYWwodXJsOiBTdHJpbmcpIHsKICAgICAgICBhY3Rpdml0eS5ydW5PblVpVGhyZWFkIHsKICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgIGFjdGl2aXR5LnN0YXJ0QWN0aXZpdHkoCiAgICAgICAgICAgICAgICAgICAgSW50ZW50KEludGVudC5BQ1RJT05fVklFVywgVXJpLnBhcnNlKHVybCkpLmFkZEZsYWdzKEludGVudC5GTEFHX0FDVElWSVRZX05FV19UQVNLKQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9IGNhdGNoIChfOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICAvKiogT3BlbnMgYSBwcm9kdWN0IHdlYnNpdGUgaW5zaWRlIHRoZSBhcHAsIHdpdGhvdXQgYW4gYWRkcmVzcyBiYXIuICovCiAgICBASmF2YXNjcmlwdEludGVyZmFjZQogICAgZnVuIG9wZW5TaXRlKHVybDogU3RyaW5nLCB0aXRsZTogU3RyaW5nKSB7CiAgICAgICAgYWN0aXZpdHkucnVuT25VaVRocmVhZCB7IFNpdGVWaWV3ZXJBY3Rpdml0eS5zdGFydChhY3Rpdml0eSwgdXJsLCB0aXRsZSkgfQogICAgfQoKICAgIEBKYXZhc2NyaXB0SW50ZXJmYWNlCiAgICBmdW4gc2hhcmUodGl0bGU6IFN0cmluZywgdXJsOiBTdHJpbmcpIHsKICAgICAgICBhY3Rpdml0eS5ydW5PblVpVGhyZWFkIHsKICAgICAgICAgICAgdmFsIHNlbmQgPSBJbnRlbnQoSW50ZW50LkFDVElPTl9TRU5EKS5hcHBseSB7CiAgICAgICAgICAgICAgICB0eXBlID0gInRleHQvcGxhaW4iCiAgICAgICAgICAgICAgICBwdXRFeHRyYShJbnRlbnQuRVhUUkFfU1VCSkVDVCwgdGl0bGUpCiAgICAgICAgICAgICAgICBwdXRFeHRyYShJbnRlbnQuRVhUUkFfVEVYVCwgIiR0aXRsZVxuJHVybCIpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgYWN0aXZpdHkuc3RhcnRBY3Rpdml0eShJbnRlbnQuY3JlYXRlQ2hvb3NlcihzZW5kLCB0aXRsZSkpCiAgICAgICAgfQogICAgfQoKICAgIC8vIC0tLS0tIE5vdGlmaWNhdGlvbnMgLS0tLS0KCiAgICBASmF2YXNjcmlwdEludGVyZmFjZQogICAgZnVuIG5vdGlmeSh0aXRsZTogU3RyaW5nLCBib2R5OiBTdHJpbmcpIHsKICAgICAgICBpZiAocHJlZnMuZ2V0Qm9vbGVhbigibm90aWZ5X2VuYWJsZWQiLCB0cnVlKSkgewogICAgICAgICAgICBOb3RpZmllci5zaG93KGFjdGl2aXR5LCB0aXRsZSwgYm9keSkKICAgICAgICB9CiAgICB9CgogICAgQEphdmFzY3JpcHRJbnRlcmZhY2UKICAgIGZ1biBzZXROb3RpZnkoZW5hYmxlZDogQm9vbGVhbikgewogICAgICAgIHByZWZzLmVkaXQoKS5wdXRCb29sZWFuKCJub3RpZnlfZW5hYmxlZCIsIGVuYWJsZWQpLmFwcGx5KCkKICAgIH0KCiAgICAvLyAtLS0tLSBBcHAgLyBkZXZpY2UgaW5mbyAtLS0tLQoKICAgIEBKYXZhc2NyaXB0SW50ZXJmYWNlCiAgICBmdW4gZ2V0VmVyc2lvbigpOiBTdHJpbmcgPSBCdWlsZENvbmZpZy5WRVJTSU9OX05BTUUgKyAiICgiICsgQnVpbGRDb25maWcuVkVSU0lPTl9DT0RFICsgIikiCgogICAgQEphdmFzY3JpcHRJbnRlcmZhY2UKICAgIGZ1biBnZXRWZXJzaW9uQ29kZSgpOiBJbnQgPSBCdWlsZENvbmZpZy5WRVJTSU9OX0NPREUKCiAgICAvKioKICAgICAqIFRoaXMgbGVhbiB3cmFwcGVyIGRvZXMgbm90IGVtYmVkIEZpcmViYXNlLCBzbyB0aGVyZSBpcyBubyBGQ00gdG9rZW4uCiAgICAgKiBUaGUgcGFnZSB0cmVhdHMgYW4gZW1wdHkgdG9rZW4gYXMgIm5vIHB1c2ggdG9rZW4iIGFuZCBzaW1wbHkgc2tpcHMKICAgICAqIHJlZ2lzdGVyaW5nIGl0OyBpbi1hcHAgbm90aWZpY2F0aW9ucyBzdGlsbCB3b3JrIHRocm91Z2ggbm90aWZ5KCkuCiAgICAgKi8KICAgIEBKYXZhc2NyaXB0SW50ZXJmYWNlCiAgICBmdW4gZ2V0RmNtVG9rZW4oKTogU3RyaW5nID0gIiIKCiAgICBASmF2YXNjcmlwdEludGVyZmFjZQogICAgZnVuIGdldERldmljZUlkKCk6IFN0cmluZyB7CiAgICAgICAgdmFyIGlkID0gcHJlZnMuZ2V0U3RyaW5nKCJkZXZpY2VfaWQiLCBudWxsKQogICAgICAgIGlmIChpZCA9PSBudWxsKSB7CiAgICAgICAgICAgIGlkID0gVVVJRC5yYW5kb21VVUlEKCkudG9TdHJpbmcoKQogICAgICAgICAgICBwcmVmcy5lZGl0KCkucHV0U3RyaW5nKCJkZXZpY2VfaWQiLCBpZCkuYXBwbHkoKQogICAgICAgIH0KICAgICAgICByZXR1cm4gaWQKICAgIH0KfQo=
+package com.mas.store
+
+import android.content.Intent
+import android.net.Uri
+import android.webkit.JavascriptInterface
+import java.util.UUID
+
+/**
+ * The JavaScript bridge exposed to the store page as `window.MASAndroid`.
+ *
+ * IMPORTANT: this name and these method signatures are the exact contract the
+ * live store's app.js already calls (it checks `window.MASAndroid` and calls
+ * install / open / isInstalled / getActive / cancel / openSite / openExternal /
+ * notify / setNotify / getVersion / getVersionCode / getFcmToken /
+ * getDeviceId / share). If app.js ever changes the marker it looks for,
+ * rename the interface here (MainActivity.addJavascriptInterface) and the
+ * methods to match — the page detects the app only through this object.
+ */
+class MasAndroidBridge(private val activity: MainActivity) {
+
+    private val prefs by lazy {
+        activity.getSharedPreferences("mas_store", android.content.Context.MODE_PRIVATE)
+    }
+
+    // ----- APK install flow (handled by ApkInstaller) -----
+
+    @JavascriptInterface
+    fun install(url: String, id: String, title: String, sha256: String?) {
+        activity.runOnUiThread {
+            ApkInstaller.install(activity, url, id, title, sha256 ?: "")
+        }
+    }
+
+    @JavascriptInterface
+    fun cancel(id: String) {
+        ApkInstaller.cancel(id)
+    }
+
+    @JavascriptInterface
+    fun getActive(): String = ApkInstaller.activeJson()
+
+    // ----- Installed apps -----
+
+    @JavascriptInterface
+    fun isInstalled(pkg: String): Boolean {
+        return try {
+            @Suppress("DEPRECATION")
+            activity.packageManager.getPackageInfo(pkg, 0)
+            true
+        } catch (_: Exception) {
+            false
+        }
+    }
+
+    @JavascriptInterface
+    fun open(pkg: String): Boolean {
+        val intent = activity.packageManager.getLaunchIntentForPackage(pkg) ?: return false
+        return try {
+            activity.startActivity(intent)
+            true
+        } catch (_: Exception) {
+            false
+        }
+    }
+
+    // ----- Opening things -----
+
+    /** Used by the page for Google sign-in: the OAuth page opens in the real browser. */
+    @JavascriptInterface
+    fun openExternal(url: String) {
+        activity.runOnUiThread {
+            try {
+                activity.startActivity(
+                    Intent(Intent.ACTION_VIEW, Uri.parse(url)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                )
+            } catch (_: Exception) {
+            }
+        }
+    }
+
+    /** Opens a product website inside the app, without an address bar. */
+    @JavascriptInterface
+    fun openSite(url: String, title: String) {
+        activity.runOnUiThread { SiteViewerActivity.start(activity, url, title) }
+    }
+
+    @JavascriptInterface
+    fun share(title: String, url: String) {
+        activity.runOnUiThread {
+            val send = Intent(Intent.ACTION_SEND).apply {
+                type = "text/plain"
+                putExtra(Intent.EXTRA_SUBJECT, title)
+                putExtra(Intent.EXTRA_TEXT, "$title\n$url")
+            }
+            activity.startActivity(Intent.createChooser(send, title))
+        }
+    }
+
+    // ----- Notifications -----
+
+    @JavascriptInterface
+    fun notify(title: String, body: String) {
+        if (prefs.getBoolean("notify_enabled", true)) {
+            Notifier.show(activity, title, body)
+        }
+    }
+
+    @JavascriptInterface
+    fun setNotify(enabled: Boolean) {
+        prefs.edit().putBoolean("notify_enabled", enabled).apply()
+    }
+
+    // ----- App / device info -----
+
+    @JavascriptInterface
+    fun getVersion(): String = BuildConfig.VERSION_NAME + " (" + BuildConfig.VERSION_CODE + ")"
+
+    @JavascriptInterface
+    fun getVersionCode(): Int = BuildConfig.VERSION_CODE
+
+    /**
+     * This lean wrapper does not embed Firebase, so there is no FCM token.
+     * The page treats an empty token as "no push token" and simply skips
+     * registering it; in-app notifications still work through notify().
+     */
+    @JavascriptInterface
+    fun getFcmToken(): String = ""
+
+    @JavascriptInterface
+    fun getDeviceId(): String {
+        var id = prefs.getString("device_id", null)
+        if (id == null) {
+            id = UUID.randomUUID().toString()
+            prefs.edit().putString("device_id", id).apply()
+        }
+        return id
+    }
+}
