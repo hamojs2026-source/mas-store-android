@@ -1,1 +1,13 @@
-Ki5pbWwKLmdyYWRsZQovbG9jYWwucHJvcGVydGllcwovLmlkZWEKLkRTX1N0b3JlCi9idWlsZAovYXBwL2J1aWxkCi9jYXB0dXJlcwouZXh0ZXJuYWxOYXRpdmVCdWlsZAouY3h4CiouYXBrCiouYWFiCioua2V5c3RvcmUK
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.aab
+*.keystore
