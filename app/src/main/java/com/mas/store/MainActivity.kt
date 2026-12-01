@@ -1,7 +1,6 @@
 package com.mas.store
 
 import android.annotation.SuppressLint
-import android.app.Activity
 import android.app.DownloadManager
 import android.content.Intent
 import android.net.Uri
@@ -19,6 +18,7 @@ import android.webkit.WebView
 import android.webkit.WebViewClient
 import android.widget.ProgressBar
 import android.widget.Toast
+import androidx.activity.ComponentActivity
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.swiperefreshlayout.widget.SwipeRefreshLayout
 import org.json.JSONObject
@@ -31,7 +31,7 @@ import org.json.JSONObject
  * progress and one-tap install, opening installed apps, native notifications
  * and sharing — all exposed to the page as `window.MASAndroid`.
  */
-class MainActivity : Activity() {
+class MainActivity : ComponentActivity() {
 
     companion object {
         const val STORE_URL = "https://mas-store-six.vercel.app"
